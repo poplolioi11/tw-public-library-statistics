@@ -94,6 +94,11 @@ def layout_grid(source):
             # Both independent coordinate readers check the separated original values below.
             require(not rows and len(fields) == 8, 'Unexpected first line join in pypdf')
             fields[:1] = ['-', '2,699,096']
+        if len(rows) in (len(PERIODS) - 2, len(PERIODS) - 1) and len(fields) == 1:
+            # Some pypdf versions omit all intra-row whitespace in the two change rows.
+            # Their nine printed values each have two decimal places.
+            if re.fullmatch(r'(?:-?\d+\.\d{2}){9}', fields[0]):
+                fields = re.findall(r'-?\d+\.\d{2}', fields[0])
         if len(fields) == 9:
             rows.append(fields[:4])
     require(len(rows) == len(PERIODS), 'pypdf library block row inventory changed')
