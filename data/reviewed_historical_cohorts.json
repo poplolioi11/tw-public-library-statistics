@@ -813,6 +813,72 @@
         "raw/tainan-library-2025"
       ],
       "scope": "臺南市文化局114年館藏、借閱兩報完整376格，館別、總計、留白與原報加總差各別保留。"
+    },
+    {
+      "id": "taichung_library_202609",
+      "review_status": "source_reviewed",
+      "script": "build_taichung_202609_source.py",
+      "args": [
+        "--batch",
+        "taichung_library_202609"
+      ],
+      "adapter_kind": "canonical_observations_jsonl",
+      "canonical_jsonl": "derived/taichung_library_202609_observations.jsonl",
+      "derived_csv": "derived/taichung_library_202609_long.csv",
+      "inputs": [
+        "raw/taichung-library-202609/monthly-202609.pdf"
+      ],
+      "dependencies": [
+        "scripts/build_nov2026_sources.py",
+        "scripts/build_nov28_sources.py",
+        "scripts/build_discovered_20261028.py",
+        "scripts/discovered_20261028_canonical_columns.json"
+      ],
+      "outputs": [
+        "derived/taichung_library_202609_long.csv",
+        "derived/taichung_library_202609_observations.jsonl",
+        "raw/taichung-library-202609/documents.json",
+        "raw/taichung-library-202609/definition-evidence.json",
+        "raw/taichung-library-202609/source_cells.jsonl",
+        "raw/taichung-library-202609/verification.json"
+      ],
+      "raw_directories": [
+        "raw/taichung-library-202609"
+      ],
+      "scope": "臺中市115年9月統計月報表42圖書館四欄全24列；各年、各月及原刊比較列分列。"
+    },
+    {
+      "id": "nlpi_circulation_2013_2024",
+      "review_status": "source_reviewed",
+      "script": "build_nlpi_circulation_2026.py",
+      "args": [
+        "--batch",
+        "nlpi_circulation_2013_2024"
+      ],
+      "adapter_kind": "canonical_observations_jsonl",
+      "canonical_jsonl": "derived/nlpi_circulation_2013_2024_observations.jsonl",
+      "derived_csv": "derived/nlpi_circulation_2013_2024_long.csv",
+      "inputs": [
+        "raw/nlpi-circulation-2013-2024/circulation.xml"
+      ],
+      "dependencies": [
+        "scripts/build_nov2026_sources.py",
+        "scripts/build_nov28_sources.py",
+        "scripts/build_discovered_20261028.py",
+        "scripts/discovered_20261028_canonical_columns.json"
+      ],
+      "outputs": [
+        "derived/nlpi_circulation_2013_2024_long.csv",
+        "derived/nlpi_circulation_2013_2024_observations.jsonl",
+        "raw/nlpi-circulation-2013-2024/documents.json",
+        "raw/nlpi-circulation-2013-2024/definition-evidence.json",
+        "raw/nlpi-circulation-2013-2024/source_cells.jsonl",
+        "raw/nlpi-circulation-2013-2024/verification.json"
+      ],
+      "raw_directories": [
+        "raw/nlpi-circulation-2013-2024"
+      ],
+      "scope": "國資圖102–113年流通服務XML完整12年18欄，限國資圖本機關原報。"
     }
   ]
 }

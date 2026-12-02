@@ -1,26 +1,26 @@
 {
-  "dataset_version": "0.11.0",
+  "dataset_version": "0.12.0",
   "profiles": 22,
   "charts": 2767,
   "interval_queries": 847,
   "counts": {
-    "record_routes": 100282,
+    "record_routes": 100594,
     "candidate_decisions": 115356,
     "queries": 22,
     "series_edges": 63121
   },
-  "reader_bytes": 30958601,
-  "reader_sha256": "507290e849323445bb7b5f47584e5c69edb0114b7e995a4caa26efe575e43c99",
+  "reader_bytes": 31006657,
+  "reader_sha256": "60c4a04b55c814af86ef7ea6534f82ca1fa4b7e0c1098f2e28b2352983597fb4",
   "input_sha256": {
-    "derived/phase3/record_routes.jsonl.gz": "479c18ec6ec754498bcf59477ef60fcf6767f8581f8b1e24fdef68bee83cd5c4",
+    "derived/phase3/record_routes.jsonl.gz": "1dd14780b9fbadf277f2e749d4a417d3ba0d2d52d23d83cb5497128cf9c35b2a",
     "derived/phase3/candidate_decisions.jsonl.gz": "24e12ec00964c17e8086352e018253a3a91e72568c2ed0aa801b8a938b10d6c6",
     "derived/phase3/queries.jsonl": "cd7efc71d0f22d3624757d1edaa4e76f32ea3968e16286b06fa4fc6e3fa8250b",
     "derived/phase3/series_edges.jsonl": "13dc6d441e09dc30f8671cfdb8f5b3dba31dd5adcdb08347a50424160351be32",
-    "VERSION": "795d6bc79574d2aec03ad9cfec404bb95083c9dd210e6521e0d4199772d28d44",
-    "docs/phase3-summary.json": "6f60926235a698d43ff875b86dfb2faae23a32b2b9d979146af8386e0d356776",
-    "docs/phase3-profiles.json": "49bbad021b892fb832c250e6baaa67d744eb35c55e768f60b9af01a247107582",
-    "docs/phase3-contract.json": "692f4dbccfa3d4ef43a7cfd8082fab83a1a9e3144174970991086b18b4c2c9c9",
-    "derived/phase2/annotations.jsonl.gz": "8b5f3d2892fe95e2522b75761e12a5bc1835cc3fb4773d219c0bc0d72d5720a8"
+    "VERSION": "8a932413d42f95082f8323447652379a4885e328329efca3a67ec9c793c09940",
+    "docs/phase3-summary.json": "02136562b39a8dc416524234ad9e0fec35013b20b4d3939a975dd46875046063",
+    "docs/phase3-profiles.json": "a8fd1788c577d0586166b46e1d0d9d49fab0f95522c1a53f033ce67ff241800a",
+    "docs/phase3-contract.json": "e24c1721245f92ff6cbc1cebb45e81660792e8d386a19d8e09ce984f1b170d5e",
+    "derived/phase2/annotations.jsonl.gz": "79bcf0ffd95af8cf2ba61ee07700478464dbb8539b7092aef2be986b2ff90642"
   },
   "only_authorized_adjacent_lines": true
 }

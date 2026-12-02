@@ -1,0 +1,22 @@
+{
+  "documents": [
+    {
+      "candidate_id": "nlpi-circulation-2013-2024",
+      "title": "國立公共資訊圖書館流通服務統計",
+      "sha256": "10a0a26ac09d4b7cc6880f1440c8f11b33693881cd26038dc0d2ef4c0737f138",
+      "source_sha256": "10a0a26ac09d4b7cc6880f1440c8f11b33693881cd26038dc0d2ef4c0737f138",
+      "bytes": 13276,
+      "official_url": "https://www.nlpi.edu.tw/opendata/af77592f-7aeb-42af-9851-3bf1c7f16cb1?format=xml",
+      "catalogue_url": "https://data.gov.tw/dataset/26373",
+      "publisher": "國立公共資訊圖書館",
+      "source_local_path": "raw/nlpi-circulation-2013-2024/circulation.xml",
+      "retrieved_at": "2026-12-03T07:21:11.830440+08:00",
+      "edition_raw": "涵蓋民國102–113年；原XML未標版號，以原件SHA-256識別",
+      "catalogue_metadata_updated_raw": "2025-12-11 17:23",
+      "publication_date": null,
+      "recheck_interval_days": 90,
+      "license_status": "OGDL-1.0_explicit_catalog",
+      "license_url": "https://data.gov.tw/license"
+    }
+  ]
+}

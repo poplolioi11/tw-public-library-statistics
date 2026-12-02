@@ -3315,6 +3315,45 @@
     "rights": "publicly_published_statistical_facts"
   },
   {
+    "source_id": "discovered-nlpi-circulation-2013-2024-titems",
+    "year": null,
+    "data_years": [
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "periods": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "records": 216,
+    "unresolved_period_records": 0,
+    "geographies": [
+      "國立公共資訊圖書館"
+    ],
+    "source_url": "https://www.nlpi.edu.tw/opendata/af77592f-7aeb-42af-9851-3bf1c7f16cb1?format=xml",
+    "rights": "OGDL-1.0_explicit_catalog"
+  },
+  {
     "source_id": "ncl-yearbook-103-public-library",
     "year": 2013,
     "data_years": [
@@ -4627,6 +4666,55 @@
     ],
     "source_url": "https://publibstat.nlpi.edu.tw/Frontend/Dynamic/BindTypeSelect",
     "rights": "publicly_published_statistical_facts"
+  },
+  {
+    "source_id": "discovered-taichung-library-202609-t42",
+    "year": null,
+    "data_years": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      null
+    ],
+    "periods": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      null
+    ],
+    "records": 96,
+    "unresolved_period_records": 8,
+    "geographies": [
+      "臺中市"
+    ],
+    "source_url": "https://www.dbas.taichung.gov.tw/media/1490440/11509%E7%B5%B1%E8%A8%88%E6%9C%88%E5%A0%B1.pdf#page=42",
+    "rights": "OGDL-1.0_explicit_publisher_site_notice"
   },
   {
     "source_id": "local-426b754c3d9690c0",

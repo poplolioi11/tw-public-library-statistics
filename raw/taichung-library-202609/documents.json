@@ -1,0 +1,26 @@
+{
+  "documents": [
+    {
+      "candidate_id": "taichung-library-202609",
+      "title": "臺中市統計月報115年9月號表42藝文體育／圖書館概況",
+      "publisher": "臺中市政府主計處",
+      "official_url": "https://www.dbas.taichung.gov.tw/media/1490440/11509%E7%B5%B1%E8%A8%88%E6%9C%88%E5%A0%B1.pdf",
+      "catalogue_url": "https://www.dbas.taichung.gov.tw/3413223/post",
+      "detail_url": "https://www.dbas.taichung.gov.tw/media/1490440/11509%E7%B5%B1%E8%A8%88%E6%9C%88%E5%A0%B1.pdf#page=42",
+      "source_local_path": "raw/taichung-library-202609/monthly-202609.pdf",
+      "source_version_id": "taichung-library-202609@sha256:241b9291319d150f2c8b36efb83c321f3891b468ca9583cbb25d43479e238ff2",
+      "sha256": "241b9291319d150f2c8b36efb83c321f3891b468ca9583cbb25d43479e238ff2",
+      "source_sha256": "241b9291319d150f2c8b36efb83c321f3891b468ca9583cbb25d43479e238ff2",
+      "source_bytes": 36114177,
+      "retrieved_at": "2026-12-03T07:22:00.368199+08:00",
+      "publication_date": "2026-11-13",
+      "edition_raw": "115年9月號（115年11月出版）",
+      "license_status": "OGDL-1.0_explicit_publisher_site_notice",
+      "license_url": "https://data.gov.tw/license",
+      "license_evidence_url": "https://www.dbas.taichung.gov.tw/565967/post",
+      "rights_status": "publisher_notice_sources_attributed_statistical_projection_only",
+      "scope": "臺中市統計月報表42「圖書館概況」所列臺中市統計；原表未逐館分列。",
+      "recheck_interval_days": 365
+    }
+  ]
+}

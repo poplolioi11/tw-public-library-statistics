@@ -169,6 +169,10 @@ def family_scope(name,subset):
         return '115年11月發布版的22縣市歷史年度、當月與累計值；平台縣市歸類與去重口徑未明示'
     if name == '臺南市公共圖書館年度營運統計':
         return '2025年館別館藏與借閱兩完整原表；分館與原報合計分列'
+    if name == '臺中市統計月報表42圖書館概況':
+        return '115年9月版表42圖書館四欄，2017–2025年度、2025年9月至2026年9月月度及原刊比較列分開'
+    if name == '國立公共資訊圖書館流通服務統計':
+        return '2013–2024年國資圖本機關18欄年度流通服務統計；保留原報總計及未明示口徑'
     return f'{span}所列來源；按口徑與版本選取'
 
 def source_family_table(context,ai=False):
@@ -282,6 +286,8 @@ def update_backlog(context):
                 task.update(status='completed_bounded_scope', completion='113、114年版表4-22各自收錄整表及原印單位。全國年度列保留原年，無逐列印年者保留原刊版面脈絡及未知單一年。')
     write_json(path,backlog)
     lines=['# 來源分組待辦','','以[source-backlog.json](source-backlog.json)為機器主檔；[歷史批次](historical-batches.md)依registry與實際觀測產生。完成只及列明範圍，未查不表示無資料。','',f'B01與B08維持已完成指定範圍。年鑑{span}的已列核心表、公共館子群與原文數字已整理；{unknown}仍待查。', '',historical_warning(context),'','2012本輪已查公共館章、統計章、評鑑章、國資圖舊連結及閱讀報告；評鑑達標數排除，失敗舊附件已找到官網新網址。仍未取得的國圖／國資圖同口徑22縣市核心原表不推稱不存在。其他來源的授權與更新政策維持各族群原記錄。','']
+    if backlog.get('source_refresh_20261203_circulation'):
+        lines.extend(['## 臺中市月報與國資圖流通服務統計', '', '臺中2026年9月圖書館子表與國資圖2013–2024年流通服務已整理整批指定範圍。 [原件與驗收](source-refresh-20261203-circulation.md)', ''])
     if current_refresh:
         lines.extend(['## 2026-11-28 官方來源更新', '', '主計總處114年版表4-22與國圖早期原表的收錄範圍、原值疑義和期間判讀見[本版來源覆核](source-refresh-20261128.md)。', ''])
     if backlog.get('source_refresh_20261127'):

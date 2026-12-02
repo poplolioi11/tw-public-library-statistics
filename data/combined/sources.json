@@ -1751,6 +1751,23 @@
     "public_projection_policy": null
   },
   {
+    "source_id": "discovered-nlpi-circulation-2013-2024-titems",
+    "source_family": "國立公共資訊圖書館流通服務統計",
+    "source_url": "https://www.nlpi.edu.tw/opendata/af77592f-7aeb-42af-9851-3bf1c7f16cb1?format=xml",
+    "source_page_url": "https://data.gov.tw/dataset/26373",
+    "source_method": "GET",
+    "source_request": null,
+    "source_sha256": "10a0a26ac09d4b7cc6880f1440c8f11b33693881cd26038dc0d2ef4c0737f138",
+    "source_snapshot_path": "raw/nlpi-circulation-2013-2024/circulation.xml",
+    "retrieved_at": "2026-12-03T07:21:11.830440+08:00",
+    "license_status": "OGDL-1.0_explicit_catalog",
+    "license_url": "https://data.gov.tw/license",
+    "snapshot_distribution": "not_in_public_bundle",
+    "public_evidence_path": null,
+    "public_evidence_sha256": null,
+    "public_projection_policy": null
+  },
+  {
     "source_id": "ncl-yearbook-103-public-library",
     "source_family": "國家圖書館年鑑統計事實",
     "source_url": "https://www.ncl.edu.tw/files/file_pool/1/0Q083565358361733399/94c2fa45-6569-4f9e-a8dc-80d10f8ff54d.pdf#page=2",
@@ -2698,6 +2715,23 @@
     "license_status": "publicly_published_statistical_facts",
     "license_url": null,
     "snapshot_distribution": "included",
+    "public_evidence_path": null,
+    "public_evidence_sha256": null,
+    "public_projection_policy": null
+  },
+  {
+    "source_id": "discovered-taichung-library-202609-t42",
+    "source_family": "臺中市統計月報表42圖書館概況",
+    "source_url": "https://www.dbas.taichung.gov.tw/media/1490440/11509%E7%B5%B1%E8%A8%88%E6%9C%88%E5%A0%B1.pdf#page=42",
+    "source_page_url": "https://www.dbas.taichung.gov.tw/3413223/post",
+    "source_method": "GET",
+    "source_request": null,
+    "source_sha256": "241b9291319d150f2c8b36efb83c321f3891b468ca9583cbb25d43479e238ff2",
+    "source_snapshot_path": "raw/taichung-library-202609/monthly-202609.pdf",
+    "retrieved_at": "2026-12-03T07:22:00.368199+08:00",
+    "license_status": "OGDL-1.0_explicit_publisher_site_notice",
+    "license_url": "https://data.gov.tw/license",
+    "snapshot_distribution": "not_in_public_bundle",
     "public_evidence_path": null,
     "public_evidence_sha256": null,
     "public_projection_policy": null

@@ -731,6 +731,18 @@
     ]
   },
   {
+    "local_path": "raw/nlpi-circulation-2013-2024/circulation.xml",
+    "sha256": "10a0a26ac09d4b7cc6880f1440c8f11b33693881cd26038dc0d2ef4c0737f138",
+    "download_url": "https://www.nlpi.edu.tw/opendata/af77592f-7aeb-42af-9851-3bf1c7f16cb1?format=xml",
+    "source_url": "https://data.gov.tw/dataset/26373",
+    "source_title": "國立公共資訊圖書館流通服務統計",
+    "publication_date": "",
+    "source_edition_roc": "",
+    "source_ids": [
+      "discovered-nlpi-circulation-2013-2024-titems"
+    ]
+  },
+  {
     "local_path": "raw/nlpi-ebook-202611/november.odt",
     "sha256": "6fd7f499bb5251661e96e1c0068bdb49d1134da52c04f41a40843f0b725c15a7",
     "download_url": "https://plisnet.nlpi.edu.tw/public/upload/DocumentDownload/26120109150916040313120.odt",
@@ -741,6 +753,18 @@
     "source_ids": [
       "discovered-nlpi-ebook-members-202611-tannual",
       "discovered-nlpi-ebook-members-202611-tmonthly-and-cumulative"
+    ]
+  },
+  {
+    "local_path": "raw/taichung-library-202609/monthly-202609.pdf",
+    "sha256": "241b9291319d150f2c8b36efb83c321f3891b468ca9583cbb25d43479e238ff2",
+    "download_url": "https://www.dbas.taichung.gov.tw/media/1490440/11509%E7%B5%B1%E8%A8%88%E6%9C%88%E5%A0%B1.pdf#page=42",
+    "source_url": "https://www.dbas.taichung.gov.tw/3413223/post",
+    "source_title": "臺中市統計月報115年9月號表42藝文體育／圖書館概況",
+    "publication_date": "2026-11-13",
+    "source_edition_roc": "115",
+    "source_ids": [
+      "discovered-taichung-library-202609-t42"
     ]
   },
   {

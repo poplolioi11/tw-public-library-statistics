@@ -33983,6 +33983,22 @@
       "derived_csv": "derived/tainan_library_2025_long.csv",
       "review_metadata": [],
       "completeness_scope": "Only the named table/subset batch; not entire yearbook or all counties/years."
+    },
+    {
+      "cohort_id": "taichung_library_202609",
+      "status": "reviewed_bounded_scope",
+      "source_cells": 96,
+      "derived_csv": "derived/taichung_library_202609_long.csv",
+      "review_metadata": [],
+      "completeness_scope": "Only the named table/subset batch; not entire yearbook or all counties/years."
+    },
+    {
+      "cohort_id": "nlpi_circulation_2013_2024",
+      "status": "reviewed_bounded_scope",
+      "source_cells": 216,
+      "derived_csv": "derived/nlpi_circulation_2013_2024_long.csv",
+      "review_metadata": [],
+      "completeness_scope": "Only the named table/subset batch; not entire yearbook or all counties/years."
     }
   ]
 }

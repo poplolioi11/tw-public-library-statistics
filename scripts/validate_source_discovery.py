@@ -70,6 +70,12 @@ NOV_FORMAL_ROWS = {
     'tainan-library-2025-circulation': (
         'tainan_library_2025', 141, '61916a42c8d4ff569f795bc62f13c88abc05992ddff461f0ba83922aab0895f4',
         'https://data.tainan.gov.tw/File/DirectDownload/3c4a8961-38d1-4e25-92c7-a2331799d5b3?fileName=114%E5%B9%B4%E8%87%BA%E5%8D%97%E5%B8%82%E5%85%AC%E5%85%B1%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%80%9F%E9%96%B1%E4%BA%BA%E6%AC%A1%E5%8F%8A%E5%80%9F%E9%96%B1%E5%86%8A%E6%95%B8%E7%B5%B1%E8%A8%88'),
+    'taichung-library-202609': (
+        'taichung_library_202609', 96, '241b9291319d150f2c8b36efb83c321f3891b468ca9583cbb25d43479e238ff2',
+        'https://www.dbas.taichung.gov.tw/media/1490440/11509%E7%B5%B1%E8%A8%88%E6%9C%88%E5%A0%B1.pdf'),
+    'nlpi-circulation-2013-2024': (
+        'nlpi_circulation_2013_2024', 216, '10a0a26ac09d4b7cc6880f1440c8f11b33693881cd26038dc0d2ef4c0737f138',
+        'https://www.nlpi.edu.tw/opendata/af77592f-7aeb-42af-9851-3bf1c7f16cb1?format=xml'),
 }
 PUBLICATION_FIELDS = {'snapshot_distribution', 'public_evidence_path', 'public_evidence_sha256', 'public_projection_policy'}
 LAYER_NONSTATISTICAL_FIELDS = PUBLICATION_FIELDS | {'original_fields'}

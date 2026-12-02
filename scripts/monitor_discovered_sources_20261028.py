@@ -12,7 +12,8 @@ def source_documents(root):
            'raw/moe-library-ods/documents.json','raw/ncl-early-statistics/documents.json',
            'raw/ncl-reading-2025/documents.json',
            'raw/dgbas-yearbook-114/documents.json', 'raw/ncl-early-1985/documents.json', 'raw/ncl-early-89/documents.json',
-           'raw/nlpi-ebook-202611/documents.json', 'raw/tainan-library-2025/documents.json']
+           'raw/nlpi-ebook-202611/documents.json', 'raw/tainan-library-2025/documents.json',
+           'raw/taichung-library-202609/documents.json', 'raw/nlpi-circulation-2013-2024/documents.json']
     docs=[];seen=set()
     for name in paths:
         path=root/name

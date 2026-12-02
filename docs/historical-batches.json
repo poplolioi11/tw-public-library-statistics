@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "data_version": "0.11.0",
-  "data_build": "2026-12-03T06:14:58.218285+08:00",
+  "data_version": "0.12.0",
+  "data_build": "2026-12-03T07:28:32.517326+08:00",
   "registry_path": "data/reviewed_historical_cohorts.json",
   "registered_cohorts": [
     {
@@ -9008,9 +9008,187 @@
       "scope": "臺南市文化局114年館藏、借閱兩報完整376格，館別、總計、留白與原報加總差各別保留。",
       "completion_scope": "All cells/spans of explicitly listed reviewed tables or prose only; not every table/chapter/year/county.",
       "canonical_status": "all_source_count_present"
+    },
+    {
+      "id": "taichung_library_202609",
+      "review_status": "source_reviewed",
+      "derived_csv": "derived/taichung_library_202609_long.csv",
+      "source_csv_available": true,
+      "source_ids": [
+        "discovered-taichung-library-202609-t42"
+      ],
+      "data_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "edition_roc": [
+        115
+      ],
+      "publication_dates": [
+        "2026-11-13"
+      ],
+      "source_csv_counts": {
+        "records": 96,
+        "numeric_cells": 95,
+        "source_blank_cells": 0,
+        "other_missing_cells": 1,
+        "value_status_counts": {
+          "not_available_in_source": 1,
+          "reported": 95
+        }
+      },
+      "canonical_counts": {
+        "records": 96,
+        "numeric_cells": 95,
+        "source_blank_cells": 0,
+        "other_missing_cells": 1,
+        "value_status_counts": {
+          "not_available_in_source": 1,
+          "reported": 95
+        }
+      },
+      "uncertain_label_records": 0,
+      "unit_conflict_records": 0,
+      "table_inventory": [
+        {
+          "source_id": "discovered-taichung-library-202609-t42",
+          "source_table": "42",
+          "source_table_title": "藝文體育／圖書館概況",
+          "source_cells": 96,
+          "numeric_cells": 95,
+          "source_blank_cells": 0,
+          "other_missing_cells": 1,
+          "data_years": [
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "edition_roc": [
+            115
+          ],
+          "pdf_pages": [
+            "42"
+          ],
+          "printed_pages": [
+            "39"
+          ],
+          "source_sha256": [
+            "241b9291319d150f2c8b36efb83c321f3891b468ca9583cbb25d43479e238ff2"
+          ],
+          "uncertain_label_records": 0,
+          "unit_conflict_records": 0
+        }
+      ],
+      "metadata_paths": [
+        "raw/taichung-library-202609/documents.json"
+      ],
+      "scope": "臺中市115年9月統計月報表42圖書館四欄全24列；各年、各月及原刊比較列分列。",
+      "completion_scope": "All cells/spans of explicitly listed reviewed tables or prose only; not every table/chapter/year/county.",
+      "canonical_status": "all_source_count_present"
+    },
+    {
+      "id": "nlpi_circulation_2013_2024",
+      "review_status": "source_reviewed",
+      "derived_csv": "derived/nlpi_circulation_2013_2024_long.csv",
+      "source_csv_available": true,
+      "source_ids": [
+        "discovered-nlpi-circulation-2013-2024-titems"
+      ],
+      "data_years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "edition_roc": [],
+      "publication_dates": [],
+      "source_csv_counts": {
+        "records": 216,
+        "numeric_cells": 204,
+        "source_blank_cells": 0,
+        "other_missing_cells": 12,
+        "value_status_counts": {
+          "reported": 204,
+          "source_marker": 12
+        }
+      },
+      "canonical_counts": {
+        "records": 216,
+        "numeric_cells": 204,
+        "source_blank_cells": 0,
+        "other_missing_cells": 12,
+        "value_status_counts": {
+          "reported": 204,
+          "source_marker": 12
+        }
+      },
+      "uncertain_label_records": 0,
+      "unit_conflict_records": 0,
+      "table_inventory": [
+        {
+          "source_id": "discovered-nlpi-circulation-2013-2024-titems",
+          "source_table": "items",
+          "source_table_title": "國立公共資訊圖書館流通服務統計",
+          "source_cells": 216,
+          "numeric_cells": 204,
+          "source_blank_cells": 0,
+          "other_missing_cells": 12,
+          "data_years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "edition_roc": [],
+          "pdf_pages": [],
+          "printed_pages": [],
+          "source_sha256": [
+            "10a0a26ac09d4b7cc6880f1440c8f11b33693881cd26038dc0d2ef4c0737f138"
+          ],
+          "uncertain_label_records": 0,
+          "unit_conflict_records": 0
+        }
+      ],
+      "metadata_paths": [
+        "raw/nlpi-circulation-2013-2024/documents.json"
+      ],
+      "scope": "國資圖102–113年流通服務XML完整12年18欄，限國資圖本機關原報。",
+      "completion_scope": "All cells/spans of explicitly listed reviewed tables or prose only; not every table/chapter/year/county.",
+      "canonical_status": "all_source_count_present"
     }
   ],
-  "registered_source_cells": 61698,
+  "registered_source_cells": 62010,
   "historical_canonical_records": 21493,
   "legacy_canonical_scope": {
     "records": 1269,

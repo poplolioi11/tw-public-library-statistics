@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-02T22:23:15.810958+00:00",
+  "checked_at": "2026-12-02T23:33:23.454408+00:00",
   "status": "pass",
-  "assertions": 1311941,
+  "assertions": 1312253,
   "scope": "3091 core source cells exhaustively checked; all NCL adapter lineage/number states checked. Complete independently fixed glyph grids for explicitly reviewed cohorts and image/header/row/footnote selections are separately bounded in each evidence report. Older source review limits remain individually reported.",
   "independent_of_pipeline_and_extractors": true,
   "network_used": false,
@@ -474,7 +474,7 @@
   },
   "components": {
     "status": "pass",
-    "canonical_records_checked": 78582,
+    "canonical_records_checked": 78894,
     "local_raw_documents_checked": 35,
     "local_raw_cells_and_derived_rows_checked": 25184,
     "blank_non_observation_raw_rows_excluded": 5,
@@ -483,13 +483,13 @@
     "conflicting_value_groups": 0,
     "historical_adapter_records_checked": 1489,
     "additional_ncl_expected_records": 17912,
-    "complete_discovered_original_records_separately_verified": 43786,
+    "complete_discovered_original_records_separately_verified": 44098,
     "explicit_missing_source_markers_retained": 4,
     "pdf_raw_files_hash_checked": 6,
     "local_verification_level": "All original JSON cells and complete original objects vs derived; every nonduplicate adapter record vs derived and raw.",
     "historical_verification_level": "Every adapter record vs derived and PDF source hashes; NCL visual sample scope reported separately. DGBAS PDF content not independently transcribed in this adapter review.",
     "inputs": {
-      "components_sha256": "aabda19c000fe617d64fc4fb9dba1888cb5288409eb01e0923946151b241b42a",
+      "components_sha256": "650cce10d11133a582d8fbf54b163c5d35a89a5c4e55207e7c3cb23d5d1c044e",
       "local_derived_sha256": "d7ae5850837da2c085668ee8f7f5ad260fc76bb06fc1d929d70447932bd063da"
     }
   },
@@ -570,6 +570,14 @@
       "tainan-library-2025-circulation": {
         "canonical_observations_checked": 141,
         "source_sha256": "61916a42c8d4ff569f795bc62f13c88abc05992ddff461f0ba83922aab0895f4"
+      },
+      "taichung-library-202609": {
+        "canonical_observations_checked": 96,
+        "source_sha256": "241b9291319d150f2c8b36efb83c321f3891b468ca9583cbb25d43479e238ff2"
+      },
+      "nlpi-circulation-2013-2024": {
+        "canonical_observations_checked": 216,
+        "source_sha256": "10a0a26ac09d4b7cc6880f1440c8f11b33693881cd26038dc0d2ef4c0737f138"
       }
     }
   },
@@ -769,9 +777,9 @@
   },
   "combined": {
     "status": "pass",
-    "records_checked": 81673,
+    "records_checked": 81985,
     "all_original_fields_preserved": true,
-    "snapshot_sha256": "c726e4a7d78901ae7a813dd99822d5320d79e96236107093240488a42e890bbc"
+    "snapshot_sha256": "cc19db86374ae449701b9d0a2a9b12e0b3156f308165d2e2fef1fc73d9ce7c59"
   },
   "ncl_v02_targeted_image_review": {
     "report_path": "research/ncl-v02-independent-image-samples.json",

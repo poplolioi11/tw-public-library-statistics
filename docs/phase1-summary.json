@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "scope_id": "public-library-source-inventory-2005-2025-v1",
   "scope_version": "1.0.0",
-  "dataset_version": "0.11.0",
-  "canonical_records": 81673,
-  "canonical_statistical_content_sha256": "788d331d79ea770044f6041dd96cf25bedf1c65f1854c9ca7be5bc8de4017daa",
+  "dataset_version": "0.12.0",
+  "canonical_records": 81985,
+  "canonical_statistical_content_sha256": "29d38afd4f011c790ec9d777c3f74712871ee24d293aa33f699c6dea42ef826b",
   "authority_slots_expected": 88,
   "authority_slots_with_recorded_attempt": 88,
   "authority_check_status_counts": {
@@ -18,12 +18,12 @@
     "checked_relevant_source_found": 8
   },
   "source_candidates_listed": 440,
-  "reviewed_batch_inventory_entries": 27,
-  "raw_source_profiles": 51445,
+  "reviewed_batch_inventory_entries": 29,
+  "raw_source_profiles": 51713,
   "discovery_matrix_cells": 4830,
   "matched_value_navigation_cells": 3671,
-  "unclassified_observations": 21296,
-  "historical_or_other_raw_region_profiles": 15007,
+  "unclassified_observations": 21392,
+  "historical_or_other_raw_region_profiles": 15223,
   "all_original_observation_ids_accounted_for": true,
   "all_history_complete": false,
   "cross_year_comparability_certified": false,
@@ -65,14 +65,14 @@
     },
     {
       "path": "canonical_statistical_content",
-      "sha256": "788d331d79ea770044f6041dd96cf25bedf1c65f1854c9ca7be5bc8de4017daa"
+      "sha256": "29d38afd4f011c790ec9d777c3f74712871ee24d293aa33f699c6dea42ef826b"
     },
     {
       "path": "raw/phase1-inventory/central.json",
       "sha256": "39fc33e4d6a1798709f931e009c475dc2b42b372acc722741a5a6e6142d25dfe"
     }
   ],
-  "unresolved_period_records": 695,
+  "unresolved_period_records": 703,
   "canonical_period_policy": "Canonical null years remain in complete original source profiles but never enter confirmed annual navigation slots; publication/edition years are not substituted.",
   "supplemental_source_batches": [
     {

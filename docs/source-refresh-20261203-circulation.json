@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-12-03",
+  "release_version": "0.12.0",
+  "observations_added": 312,
+  "completed_batches": [
+    {
+      "cohort_id": "taichung_library_202609",
+      "component_source_ids": [
+        "taichung-library-202609"
+      ],
+      "observations": 96,
+      "scope": "臺中市115年9月統計月報表42圖書館四欄全24列；各年、各月及原刊比較列分列。",
+      "official_url": "https://www.dbas.taichung.gov.tw/media/1490440/11509%E7%B5%B1%E8%A8%88%E6%9C%88%E5%A0%B1.pdf",
+      "source_sha256": "241b9291319d150f2c8b36efb83c321f3891b468ca9583cbb25d43479e238ff2",
+      "verification": "raw/taichung-library-202609/verification.json",
+      "value_statuses": {
+        "not_available_in_source": 1,
+        "reported": 95
+      }
+    },
+    {
+      "cohort_id": "nlpi_circulation_2013_2024",
+      "component_source_ids": [
+        "nlpi-circulation-2013-2024"
+      ],
+      "observations": 216,
+      "scope": "國資圖102–113年流通服務XML完整12年18欄，限國資圖本機關原報。",
+      "official_url": "https://www.nlpi.edu.tw/opendata/af77592f-7aeb-42af-9851-3bf1c7f16cb1?format=xml",
+      "source_sha256": "10a0a26ac09d4b7cc6880f1440c8f11b33693881cd26038dc0d2ef4c0737f138",
+      "verification": "raw/nlpi-circulation-2013-2024/verification.json",
+      "value_statuses": {
+        "reported": 204,
+        "source_marker": 12
+      }
+    }
+  ],
+  "scope_and_quality": "docs/source-refresh-20261203-circulation.md",
+  "human_sample_reading_completed": false,
+  "human_double_collation_completed": false
+}

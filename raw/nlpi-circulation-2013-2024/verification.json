@@ -1,0 +1,80 @@
+{
+  "records": 216,
+  "source_sha256": "10a0a26ac09d4b7cc6880f1440c8f11b33693881cd26038dc0d2ef4c0737f138",
+  "original_grid_sha256": "f88d089052596ebabb08c938129b22d6ddcd156b926b83a0056d428cb1969c08",
+  "independent_parsers": [
+    "xml.etree.ElementTree",
+    "xml.dom.minidom"
+  ],
+  "original_rows": 12,
+  "statistical_fields_per_row": 18,
+  "tables": {
+    "items": 216
+  },
+  "value_statuses": {
+    "reported": 204,
+    "source_marker": 12
+  },
+  "reported_zeroes": 0,
+  "official_catalogue": "https://data.gov.tw/dataset/26373",
+  "license_url": "https://data.gov.tw/license",
+  "original_totals_arithmetic_checks": {
+    "新增讀者申辦件數總計": {
+      "component_labels": [
+        "借閱證新增讀者申辦件數",
+        "數位借閱證新增讀者申辦件",
+        "電子書會員新增讀者申辦件",
+        "合作播映證新增申辦件"
+      ],
+      "matched": 12,
+      "skipped_due_to_source_marker": [],
+      "discrepancies": [],
+      "comparison_note": "僅核原欄的算術關係，原報總計、單位與母體均保留"
+    },
+    "讀者總人數總計": {
+      "component_labels": [
+        "實體證讀者總人數",
+        "數位讀者總人數",
+        "一證通用讀者總人數"
+      ],
+      "matched": 9,
+      "skipped_due_to_source_marker": [
+        "102年",
+        "103年",
+        "104年"
+      ],
+      "discrepancies": [],
+      "comparison_note": "僅核原欄的算術關係，原報總計、單位與母體均保留"
+    },
+    "借閱冊數總計": {
+      "component_labels": [
+        "紙本書借閱冊數",
+        "電子書借閱冊數",
+        "視聽資料借閱件數"
+      ],
+      "matched": 12,
+      "skipped_due_to_source_marker": [],
+      "discrepancies": [],
+      "comparison_note": "僅核原欄的算術關係，原報總計、單位與母體均保留"
+    },
+    "借閱人次總計": {
+      "component_labels": [
+        "紙本書借閱人次",
+        "電子書借閱人次",
+        "視聽資料借閱人次"
+      ],
+      "matched": 12,
+      "skipped_due_to_source_marker": [],
+      "discrepancies": [],
+      "comparison_note": "僅核原欄的算術關係，原報總計、單位與母體均保留"
+    }
+  },
+  "exceptional_reported_original_values": [
+    {
+      "year": 2016,
+      "source_column": "入館人數",
+      "value_raw": "2168239.5"
+    }
+  ],
+  "human_double_collation_completed": false
+}

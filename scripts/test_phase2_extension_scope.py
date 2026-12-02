@@ -24,6 +24,8 @@ class Phase2ExtensionScope(unittest.TestCase):
             'derived/ncl_early_89_observations.jsonl',
             'derived/nlpi_ebook_202611_observations.jsonl',
             'derived/tainan_library_2025_observations.jsonl',
+            'derived/taichung_library_202609_observations.jsonl',
+            'derived/nlpi_circulation_2013_2024_observations.jsonl',
         ):
             cls.rows.update({row['observation_id']:row for row in record_io.rows(ROOT,name)})
 
@@ -42,9 +44,10 @@ class Phase2ExtensionScope(unittest.TestCase):
             {'ncl-ed94-statistics':24, 'moe-library-ods':18632, 'ncl-ed90-statistics':23,
              'ncl-ed92-statistics':24, 'ncl-ed93-statistics':24, 'ncl-reading-2025-report':39,
              'dgbas-yearbook-114':312, 'ncl-ed2-public-libraries-1985':8, 'ncl-ed89-public-libraries':402,
-             'nlpi-ebook-members-202611':3564,'tainan-library-2025-collection':235,'tainan-library-2025-circulation':141},
+             'nlpi-ebook-members-202611':3564,'tainan-library-2025-collection':235,'tainan-library-2025-circulation':141,
+             'taichung-library-202609':96,'nlpi-circulation-2013-2024':216},
         )
-        self.assertEqual(report['accepted_records'],43786)
+        self.assertEqual(report['accepted_records'],44098)
 
     def test_ebook_report_keeps_month_cumulative_and_subtotal_separate(self):
         expected = {

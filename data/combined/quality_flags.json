@@ -503,7 +503,9 @@
     "raw/ncl-early-1985/documents.json",
     "raw/ncl-early-89/documents.json",
     "raw/nlpi-ebook-202611/documents.json",
-    "raw/tainan-library-2025/documents.json"
+    "raw/tainan-library-2025/documents.json",
+    "raw/taichung-library-202609/documents.json",
+    "raw/nlpi-circulation-2013-2024/documents.json"
   ],
   "reviewed_cohort_registry": "data/reviewed_historical_cohorts.json",
   "historical_batch_inventory": "docs/historical-batches.json",

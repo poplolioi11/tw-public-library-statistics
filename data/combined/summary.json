@@ -1,17 +1,17 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "canonical_jsonl_path": "data/combined/observations.jsonl.gz",
   "jsonl_compression": "gzip",
-  "canonical_uncompressed_sha256": "817d5b8ebc55dd9f4766fa9e90c30c99adef5a3db9d20563205ad0a14869c8fb",
+  "canonical_uncompressed_sha256": "aaec2c705a381ef3602ab6fe5bc73078e8abdc5f868c3d0a51ed12bc3ed419e7",
   "canonical_csv_path": "data/combined/observations.csv.gz",
   "canonical_sqlite_path": "data/combined/library_statistics.sqlite.gz",
-  "built_at": "2026-12-03T06:24:27.567535+08:00",
-  "records": 81673,
-  "missing_cells": 9820,
+  "built_at": "2026-12-03T07:34:33.755697+08:00",
+  "records": 81985,
+  "missing_cells": 9833,
   "null_value_status_counts": {
-    "not_available_in_source": 206,
+    "not_available_in_source": 207,
     "source_blank": 1451,
-    "source_marker": 8163
+    "source_marker": 8175
   },
   "reference_years": [
     1985,
@@ -52,9 +52,9 @@
     2025,
     2026
   ],
-  "unresolved_period_records": 695,
-  "source_series": 9628,
-  "source_groups": 292,
+  "unresolved_period_records": 703,
+  "source_series": 9662,
+  "source_groups": 294,
   "source_families": {
     "國家圖書館年鑑統計事實": 21300,
     "主計總處歷史全國統計": 220,
@@ -65,25 +65,27 @@
     "國資圖電子書服務平台縣市會員統計": 3564,
     "國家圖書館閱讀報告統計事實": 193,
     "國資圖公開全國圖表": 855,
+    "國立公共資訊圖書館流通服務統計": 216,
     "地方政府開放歷史表": 14751,
+    "臺中市統計月報表42圖書館概況": 96,
     "國資圖2023開放資料（含縣市）": 2236,
     "臺南市公共圖書館年度營運統計": 376
   },
   "scope_statement": "已驗證可得來源的全量整理；不是宣稱臺灣所有年代、所有縣市與每一圖書館都已完整。",
   "all_history_complete": false,
   "null_status_counts": {
-    "not_available_in_source": 206,
+    "not_available_in_source": 207,
     "source_blank": 1451,
-    "source_marker": 8163
+    "source_marker": 8175
   },
   "value_status_counts": {
-    "not_available_in_source": 206,
-    "reported": 69639,
+    "not_available_in_source": 207,
+    "reported": 69938,
     "reported_decimal": 2214,
     "source_blank": 1451,
-    "source_marker": 8163
+    "source_marker": 8175
   },
   "publication_profile": "statistical_fields_only",
   "omitted_contact_original_files": 22,
-  "statistical_content_sha256": "788d331d79ea770044f6041dd96cf25bedf1c65f1854c9ca7be5bc8de4017daa"
+  "statistical_content_sha256": "29d38afd4f011c790ec9d777c3f74712871ee24d293aa33f699c6dea42ef826b"
 }

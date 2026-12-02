@@ -1,28 +1,28 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.11.0",
+  "dataset_version": "0.12.0",
   "scope": "All existing quantitative records audited in a separate evidence-qualified definition layer; raw data unchanged.",
   "layers": {
-    "canonical": 81673,
+    "canonical": 81985,
     "local_statistical_cells": 18486,
     "programme_quantities": 123
   },
-  "total_quantitative_records": 100282,
+  "total_quantitative_records": 100594,
   "programme_row_view_not_added": 119,
   "original_cell_view_not_added": 33705,
-  "source_definition_cards": 470,
-  "comparison_groups": 44687,
+  "source_definition_cards": 472,
+  "comparison_groups": 44721,
   "groups_with_multiple_eligible_periods": 1677,
   "groups_with_multiple_eligible_years": 554,
   "comparison_status_counts": {
     "published_panel_limited": 33843,
-    "source_series_only": 34260,
-    "unresolved": 32179
+    "source_series_only": 34517,
+    "unresolved": 32234
   },
   "literal_unit_suffix_upgrades": 0,
   "strict_literal_month_code_records": 14400,
   "breakpoint_rules": 100,
-  "canonical_statistical_content_sha256": "788d331d79ea770044f6041dd96cf25bedf1c65f1854c9ca7be5bc8de4017daa",
+  "canonical_statistical_content_sha256": "29d38afd4f011c790ec9d777c3f74712871ee24d293aa33f699c6dea42ef826b",
   "canonical_values_modified": false,
   "all_years_all_definitions_certified": false,
   "all_history_complete": false,
@@ -44,24 +44,26 @@
     "raw/ncl-early-89/definition-evidence.json": "69143f1ff9f12b95c2577e944e619e6605dd1178362f9b51147aff774b18406d",
     "raw/nlpi-ebook-202611/definition-evidence.json": "d4c26365472c60ced0115e7ff0e19e83d0481f15ed3d9c878e6db352260b7264",
     "raw/tainan-library-2025/definition-evidence.json": "234dc1bb30dffc2983af2d93e80162b3d15adf78dc01ef84bea1e4d557c946b3",
+    "raw/taichung-library-202609/definition-evidence.json": "215e17c2541957d454abb6a33728d3a17ccc928f2ea88ef3675e3405f789ee8c",
+    "raw/nlpi-circulation-2013-2024/definition-evidence.json": "27ea7d511bbe30d8f6699f5d61c56a95131e13a9183f26d3f9e3cb62acc4b2d0",
     "raw/phase2-definitions/current-reference-sources.json": "9aa1ee0dd56a6b5830a4322d91881716bec139814b4f1d165d540b05ea187b80",
     "docs/phase2-contract.json": "bd44783729031e448e7a1b255bbecea332acc6d3bcfc29b5ff2b0bae0bb256e9",
-    "scripts/phase2_engine.py": "3adf94de0c461f5a2994ef7a50c774407c9c74468e25e1baec198f658bf5e05b",
+    "scripts/phase2_engine.py": "47679044bf8e0be6368894319666d179151efa6f18845f6b53d0bf4442665f90",
     "scripts/build_phase2.py": "8d16f8ab396bdf730ad52a24e8ca07847c183c8273f27faa797945edd3355df5"
   },
   "layer_raw_fingerprints": {
-    "canonical": "788d331d79ea770044f6041dd96cf25bedf1c65f1854c9ca7be5bc8de4017daa",
+    "canonical": "29d38afd4f011c790ec9d777c3f74712871ee24d293aa33f699c6dea42ef826b",
     "local_statistical_cells": "2f3b30127fbf12aa743de1e2844a02681e7a967a8cb1efe7cbdc4a7c83e4335f",
     "programme_quantities": "503f2e60d56f34ddbcc7c392cb638e8e535676a7d90097331cf2470931cac662"
   },
   "outputs": {
     "derived/phase2/annotations.csv.gz": {
-      "sha256": "7e631071532cab135815fbbd0344044d9b9739d097cb2004388361f3a5771f5e",
-      "bytes": 23315400
+      "sha256": "124dfec39515cefacadefb0b79a485abe15d1d5a2895416f8196261a8513d696",
+      "bytes": 23495287
     },
     "derived/phase2/annotations.jsonl.gz": {
-      "sha256": "8b5f3d2892fe95e2522b75761e12a5bc1835cc3fb4773d219c0bc0d72d5720a8",
-      "bytes": 26878120
+      "sha256": "79bcf0ffd95af8cf2ba61ee07700478464dbb8539b7092aef2be986b2ff90642",
+      "bytes": 27072544
     },
     "derived/phase2/breakpoints.csv": {
       "sha256": "cd6cba04f320e01725e1a7b3e430754082d32c61ac68efb994d1b362238c47bf",
@@ -256,124 +258,124 @@
       "bytes": 55361486
     },
     "derived/phase2/by_year/canonical/2013.csv": {
-      "sha256": "e690de06de947108126337bbed284b4f7667fc4e1aa7826b193593d69f8a7083",
-      "bytes": 3924084
+      "sha256": "702254d428cbc36cfe1e8787cb70bdc176ef3bdf43b497cb75f1757486a51c82",
+      "bytes": 3963230
     },
     "derived/phase2/by_year/canonical/2013.jsonl": {
-      "sha256": "4e828ef2a04941338e2e835afb2ffd69d7c33d2118c6be7334c62a4b27e3e8ed",
-      "bytes": 5300479
+      "sha256": "71a85a08627148f8934b9cf3812ed81b74b798b8d5fdf92ebc997de82ea89160",
+      "bytes": 5352737
     },
     "derived/phase2/by_year/canonical/2014.csv": {
-      "sha256": "aded3aec28bb67a07ba7d96c1b2287b1844a0e1eb9d2f91e48412879964049a5",
-      "bytes": 4112552
+      "sha256": "45406a5bf5e266258db09d799663f17c386c4cddfb90c993bfbf45232ef1a43e",
+      "bytes": 4151698
     },
     "derived/phase2/by_year/canonical/2014.jsonl": {
-      "sha256": "21a22d9138dd664e378cc3d2849f7a27797f718f2f85844f6a6ba454567cd6d5",
-      "bytes": 5567487
+      "sha256": "9537bc452e65b34653f983f2d1e8d1621fa8e793147d8cf41889f4dae6ec72ef",
+      "bytes": 5619745
     },
     "derived/phase2/by_year/canonical/2015.csv": {
-      "sha256": "4dc875b27a983c8b0661229c1e320196b78a86fbebef319121c5a27bf19ed4db",
-      "bytes": 4874128
+      "sha256": "bcae496bbb80b24ecd047cd48b8d98908cd8d99b7c0b2ee07e37d01ff4cc3348",
+      "bytes": 4913277
     },
     "derived/phase2/by_year/canonical/2015.jsonl": {
-      "sha256": "bd31212abb067477e9915110455f1dbeea0338c3e53a2744468e5520d3b4ce08",
-      "bytes": 6560233
+      "sha256": "06be34cea397e3fa1381e9023a227d719fd3bbf8533c4d2578435570b5b568f6",
+      "bytes": 6612494
     },
     "derived/phase2/by_year/canonical/2016.csv": {
-      "sha256": "5e7b2887217b2a265a295ef9faea878c894b898b0fcc7830d0b8dc325095c0b8",
-      "bytes": 6236469
+      "sha256": "f9ba50c5edecd597610240aa4ac40aaf53152ad74a6dcb0bedede3274c5175b4",
+      "bytes": 6275347
     },
     "derived/phase2/by_year/canonical/2016.jsonl": {
-      "sha256": "7cb2208ce4d3497c1a8eec6e7bdfc3add54816bc17ed9f358aee69e3936b3775",
-      "bytes": 8551415
+      "sha256": "5915efa84f68a97eb6498ada4541d4d6b16650beb91019eb678129b75c6ab1b7",
+      "bytes": 8603409
     },
     "derived/phase2/by_year/canonical/2017.csv": {
-      "sha256": "e063b3bf3a428d029cb132dec07baf4d1a06b39d106a3dda4cdde0cb1c6d4dc5",
-      "bytes": 6507898
+      "sha256": "d2c9704ee212f9b9bdb8fcc5009ddbea19df956c60d7efb55b972e0907abdd73",
+      "bytes": 6555410
     },
     "derived/phase2/by_year/canonical/2017.jsonl": {
-      "sha256": "999685eda7d9ada7ab78be5bb9a8082742c2cae7aad2c469fea73c7a81f7375e",
-      "bytes": 8934022
+      "sha256": "8bb7d7e1b06e77fd6f8888b6032e2d46090d695993250d81098adb88156fd6dc",
+      "bytes": 8997552
     },
     "derived/phase2/by_year/canonical/2018.csv": {
-      "sha256": "78d719d2c5fb4722c0affdb90d90532400c9cd8858a911809ff435ba12e277ad",
-      "bytes": 6897204
+      "sha256": "5e874d65b9d31c53e72bb6afc1f1521db891a9886b66955fc1e1d4f4a82e2daa",
+      "bytes": 6944624
     },
     "derived/phase2/by_year/canonical/2018.jsonl": {
-      "sha256": "84f67f7a3258e0c56a39991167a2fd4ae1263a0f26102a5942355219dba1399f",
-      "bytes": 9460162
+      "sha256": "141718fd2bf82b98447b384d9cfa3070d2975e5ae4cfae0988391183ddd68aad",
+      "bytes": 9523600
     },
     "derived/phase2/by_year/canonical/2019.csv": {
-      "sha256": "36bf4c997dbdeb8b75d780dc08821d98465f40bb950a40b8965f4c230e8beee7",
-      "bytes": 6726945
+      "sha256": "cc741833dd081715823e3e7f695beb99ff613daf39eef4f7fdfb903b47874997",
+      "bytes": 6774365
     },
     "derived/phase2/by_year/canonical/2019.jsonl": {
-      "sha256": "5d9e7d8af014e743d12f4a427f2dc7e3026faac99bae17e6be523d55623355e2",
-      "bytes": 9251937
+      "sha256": "388cc1545cb488646740f899804cd281d851ff8631a58c5ab02f2e8911c22690",
+      "bytes": 9315375
     },
     "derived/phase2/by_year/canonical/2020.csv": {
-      "sha256": "ae95ad4ab82ec6a5278858dbae61b5a2dc5d24e1d1abc9b24b67029dcaccdfd3",
-      "bytes": 7327221
+      "sha256": "da3993eb75d612babe63683bd97998b6fd8334081e93f644a6b196603324affb",
+      "bytes": 7374641
     },
     "derived/phase2/by_year/canonical/2020.jsonl": {
-      "sha256": "ef5d524b496a1f8ce088e23b4f3e90e7002d4f480b95159bbccdfa4383ae4e20",
-      "bytes": 10061104
+      "sha256": "591eb1f368983cb737bb37dc17d5216dca38c577164a3b1349f4b40451ed8c6a",
+      "bytes": 10124542
     },
     "derived/phase2/by_year/canonical/2021.csv": {
-      "sha256": "74b96132c66801d0305e4b2de818801882a8610bc71691e50ccc040b182e6501",
-      "bytes": 7240864
+      "sha256": "1a4a2eb2dfcf3244fc02c5eec29d7933a2bd257842a074a0b9a46caf93badd4a",
+      "bytes": 7288288
     },
     "derived/phase2/by_year/canonical/2021.jsonl": {
-      "sha256": "aeae17b782130d95b772ad945b82e8000fcf4ed6973e0fa450a6c4d01d028719",
-      "bytes": 9969080
+      "sha256": "45232c741aa483e0263f0325b17efa7a40cbcb1517a1973789e9e3c24242db4f",
+      "bytes": 10032522
     },
     "derived/phase2/by_year/canonical/2022.csv": {
-      "sha256": "935cda863bbe68d89e19ed929e28ff42bc13f46b5bb3e7fcbc9bbaadb9848f2b",
-      "bytes": 7911426
+      "sha256": "f07085b727ee30dbd67191cbb9fae8c61023595eb0b821138669304d47bd8b87",
+      "bytes": 7958868
     },
     "derived/phase2/by_year/canonical/2022.jsonl": {
-      "sha256": "b49e627e2f7d46f71dfa19624c51f3be519e5520e6ae03f0741e3ff629056b57",
-      "bytes": 10821863
+      "sha256": "0523f448abe6f070757f50be60e17e1c1490ce864509fad98cee1aea41b5c4d7",
+      "bytes": 10885323
     },
     "derived/phase2/by_year/canonical/2023.csv": {
-      "sha256": "2ff84c58f4f860893b244fddcaa2e3e2c8a4c0c49f3bb32230a48709c1ef29ba",
-      "bytes": 11897812
+      "sha256": "812c6b3c094ef91cdfdc1edfced2bd8e20fc0d3d71acb7d8614246d1046ca6da",
+      "bytes": 11945253
     },
     "derived/phase2/by_year/canonical/2023.jsonl": {
-      "sha256": "2e19b383f9052a405d5a7be0c22e91c8f8a8f63a2470fba4f1c9fe83d8e38dc2",
-      "bytes": 16515078
+      "sha256": "60bcc46a16c6a75ac624fd194fb1e42fbb552d7546a8f6ac30bef4233e55b864",
+      "bytes": 16578537
     },
     "derived/phase2/by_year/canonical/2024.csv": {
-      "sha256": "71da56197797b78d8c46780fe23fa8a320f3bfbcf7acc9b8c6e48c85bd83fcb2",
-      "bytes": 8236493
+      "sha256": "0d4b666e4b07d59394033b1f00c2c6431fa8f24d9c44865a9d8f4314002a7c5e",
+      "bytes": 8283934
     },
     "derived/phase2/by_year/canonical/2024.jsonl": {
-      "sha256": "7faddbb4d93fd50452d863f8363f3136fedca2a5665f36584b45906e34e6d034",
-      "bytes": 11277306
+      "sha256": "aa27d0079d5cc79ec86716a1a69a6b5c391a273625e0f47ec5e487e25de781b5",
+      "bytes": 11340765
     },
     "derived/phase2/by_year/canonical/2025.csv": {
-      "sha256": "278e1382958ff46224afc44a992f8482e693de806db680783fab72fd9de32428",
-      "bytes": 6353437
+      "sha256": "35700eaf16ea16eed52eb68d980596ec31bad1e537daad74150b3c54576a76a3",
+      "bytes": 6396389
     },
     "derived/phase2/by_year/canonical/2025.jsonl": {
-      "sha256": "cc9101821d1593598955920d22a6e94e62b3a72c6898e4541bbde4848f64d438",
-      "bytes": 8786596
+      "sha256": "e11c2bf1f963cd2e0ec1b83de2f2a3e6a27c201c64da01ea0f64c3fe77f78447",
+      "bytes": 8844038
     },
     "derived/phase2/by_year/canonical/2026.csv": {
-      "sha256": "ea841e18f5b6e358c33d036102e920d1751e11e84c6767d94bcbc88547547158",
-      "bytes": 5367576
+      "sha256": "ed6957b8d3eb19f299ddf1d5032628058a957358411a32f2df19e01dfc1d4c90",
+      "bytes": 5444868
     },
     "derived/phase2/by_year/canonical/2026.jsonl": {
-      "sha256": "727f54283829eba459ea276d934369690f7e37f00f76b96a76709ecb6d26e0c9",
-      "bytes": 7361202
+      "sha256": "14ed0cfb999485c879e7c97ea566a6a34fe046276f9893f9360d6600fbfb2da4",
+      "bytes": 7464576
     },
     "derived/phase2/by_year/canonical/unresolved_period.csv": {
-      "sha256": "52b63e698119ec3feaa1fc0986b13025d594ba79f1974613753dbd8af64507f3",
-      "bytes": 1579126
+      "sha256": "bcc861ba0948b9f491ef77681f8ff866a191e7c9c60eb66b991a7dfa1d2e16f1",
+      "bytes": 1597143
     },
     "derived/phase2/by_year/canonical/unresolved_period.jsonl": {
-      "sha256": "1848d9563c73119c702075eff3cb8dd78bdccaf8446a37e9d774dc8c62e0da2c",
-      "bytes": 2082494
+      "sha256": "430858da001037b012b3f4604b592c89d1e82cbc7a2e44b36350ac977740f626",
+      "bytes": 2106339
     },
     "derived/phase2/by_year/local_statistical_cells/2020.csv": {
       "sha256": "1406c58bee0a9a08915aae0d5859e31bbbc4dff4d2ede5ebe6745b9970bdede9",
@@ -448,24 +450,24 @@
       "bytes": 371725
     },
     "derived/phase2/definitions.sqlite.gz": {
-      "sha256": "f3418e1c576252ca5e90e111404695bbc85a1adfdff2899c3662c084326d03eb",
-      "bytes": 27944840
+      "sha256": "ac6751b5b6dacd3bfe50bb071744ae46653f7f4e8ba4e1ad02f7f7bbe4d28538",
+      "bytes": 28043133
     },
     "derived/phase2/evidence_cards.csv": {
-      "sha256": "32bdf9a8018318d1bf0c1f04d3d0fb78b13b90375438d3ad090e6075eb1bcad0",
-      "bytes": 8019145
+      "sha256": "c7897fb282c3ac8132337d55dd4bdb2498c21f838552b01a2cbe54187a9c546e",
+      "bytes": 8036134
     },
     "derived/phase2/evidence_cards.jsonl": {
-      "sha256": "63601c0a02cb85f2d489f954e9b240dfa1fcf11015be8a42628203a00f867602",
-      "bytes": 7760740
+      "sha256": "d064129e039ab6478991820aaca8283a1e4445214c82a83627c2397dea9e8110",
+      "bytes": 7777663
     },
     "derived/phase2/groups.csv": {
-      "sha256": "b36f27c1714826877e1f303131a87b7beb14ad98726c3a2f0f85c6813f93258a",
-      "bytes": 71676462
+      "sha256": "737ab562c9e6ac03b95ecd60fd0cd124761ff110d80a0738007e392aafacf4aa",
+      "bytes": 71744272
     },
     "derived/phase2/groups.jsonl": {
-      "sha256": "f8b8b8ae8cc28e3485ea88dc400ae097e59500566fec35551c867fa606a21144",
-      "bytes": 81890331
+      "sha256": "445aea45483553ece200e7b6a89f771f9c70cf25d739bc4128c93f3fb831225f",
+      "bytes": 81965471
     }
   },
   "partition_index": "docs/phase2-partitions.json"

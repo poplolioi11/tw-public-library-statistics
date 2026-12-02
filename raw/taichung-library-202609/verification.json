@@ -1,0 +1,39 @@
+{
+  "source_id": "taichung-library-202609",
+  "source_url": "https://www.dbas.taichung.gov.tw/media/1490440/11509%E7%B5%B1%E8%A8%88%E6%9C%88%E5%A0%B1.pdf#page=42",
+  "source_sha256": "241b9291319d150f2c8b36efb83c321f3891b468ca9583cbb25d43479e238ff2",
+  "printed_page": "39",
+  "pdf_page": 42,
+  "source_table": "42",
+  "source_table_title": "藝文體育／圖書館概況",
+  "records": 96,
+  "statistical_columns": 4,
+  "annual_rows": 9,
+  "monthly_rows": 13,
+  "reported_comparison_rows": 2,
+  "group_heading_rows_without_statistical_values": [
+    "115年"
+  ],
+  "matching_original_literals_all_three_readers": 96,
+  "ordered_numeric_grid_sha256": "cd156b1cea9eb69d832c5855652d2c9e04f3745052555a0ab6ee018d55b7dbf9",
+  "value_statuses": {
+    "not_available_in_source": 1,
+    "reported": 95
+  },
+  "reported_zeroes": 0,
+  "original_report_comparisons_verified_against_displayed_quantities": 8,
+  "comparison_unit_printed": false,
+  "rights_evidence_url": "https://www.dbas.taichung.gov.tw/565967/post",
+  "source_footnotes_in_scope": [
+    "①資料自107年起開始統計。",
+    "②係指期底數，自111年起包含電子書。"
+  ],
+  "layout_and_note_review": "原件 PDF 第42頁影像核讀；外框、期別、欄頭與註腳為排版向量，原表數值有文字層。",
+  "reader_versions": {
+    "pdfplumber": "0.11.9",
+    "pypdfium2": "5.13.0",
+    "pypdf": "6.21.4"
+  },
+  "human_sample_reading_completed": false,
+  "human_double_collation_completed": false
+}

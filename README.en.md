@@ -1,6 +1,6 @@
 # Taiwan Public Library Statistics Across Years
 
-[完整中文說明](README.md#完整中文說明) · [Open the chart explorer](https://poplolioi11.github.io/tw-public-library-statistics/) · [Download v0.11.0](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.11.0)
+[完整中文說明](README.md#完整中文說明) · [Open the chart explorer](https://poplolioi11.github.io/tw-public-library-statistics/) · [Download v0.12.0](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.12.0)
 
 This is an English translation and navigation guide to the existing Chinese documentation. It adds no new statistical observations, review certification, or dataset version. Consult the Chinese documentation for exact source terminology and original quotations.
 
@@ -14,17 +14,17 @@ Explore Taiwan's public-library collections, circulation, library counts, and se
 | --- | --- |
 | How has national book circulation changed in recent years? | [View the 2020–2024 book-loan chart](https://poplolioi11.github.io/tw-public-library-statistics/?profile=national-ncl-book-loans-panel&from=2020&to=2024). It uses one checked panel from the original publications, with a route back to the official source for each value. |
 | Where are historical county/city library counts or monthly branch tables? | [Explore county/city library counts under the DGBAS definition](https://poplolioi11.github.io/tw-public-library-statistics/?profile=county-library-count-dgbas&entity=%E8%87%BA%E5%8D%97%E5%B8%82), or [view a monthly branch-table example for Sanmin Branch](https://poplolioi11.github.io/tw-public-library-statistics/?profile=discovered-official-monthly-tables&series=comparison-9d8764a5d362caefbadaac33). |
-| How can I analyze the data myself or use it with AI? | Download [CSV](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.11.0/observations.csv.gz), [JSONL.gz](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.11.0/observations.jsonl.gz), or [SQLite](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.11.0/library_statistics.sqlite.gz). For smaller files, use the [annual index](data/by_year/index.json). See the [AI and analysis guide](AI_USAGE.md) for reading instructions. |
+| How can I analyze the data myself or use it with AI? | Download [CSV](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.12.0/observations.csv.gz), [JSONL.gz](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.12.0/observations.jsonl.gz), or [SQLite](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.12.0/library_statistics.sqlite.gz). For smaller files, use the [annual index](data/by_year/index.json). See the [AI and analysis guide](AI_USAGE.md) for reading instructions. |
 
 **Before use:** historical gaps remain, definitions differ between some sources, and transcriptions of scanned yearbooks have not undergone independent human double-checking. See [coverage and gaps](COVERAGE.md) and the [comparison rules](README.md#比較前先確認口徑) for the boundaries of the charts and source-reported values.
 
 **The 120-sample human reading and independent human double-checking are incomplete.** Some human readings have been recorded. A complete human reference set and an error rate have yet to be established. See the [source backlog](docs/source-backlog.md) and [versioned citation](CITATION.cff).
 
-**v0.11.0 adds 3,940 observations.** It includes 3,564 cells from the November 2026 NLPI e-book platform report and 376 cells from two Tainan 2025 reports. [Sources and validation](docs/source-refresh-20261203.md)
+**v0.12.0 adds 312 observations.** The complete library portion of Taichung’s September 2026 statistical bulletin contributes 96 cells. The National Library of Public Information’s own 2013–2024 circulation XML contributes 216 cells. [Sources and validation](docs/source-refresh-20261203-circulation.md)
 
 ## Version, citation, and method
 
-Version **0.11.0**. Data build date **2026-12-03**. Public repository: [poplolioi11/tw-public-library-statistics](https://github.com/poplolioi11/tw-public-library-statistics). [Download v0.11.0](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.11.0).
+Version **0.12.0**. Data build date **2026-12-03**. Public repository: [poplolioi11/tw-public-library-statistics](https://github.com/poplolioi11/tw-public-library-statistics). [Download v0.12.0](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.12.0).
 
 Use **Cite this repository** in the repository sidebar or [CITATION.cff](CITATION.cff), and record the version, selected statistical definitions, and official source tables used in your work. Version v0.9.1 was archived on Zenodo on 2026-10-30 with version DOI [10.5281/zenodo.23788194](https://doi.org/10.5281/zenodo.23788194). The fixed GitHub Release continues to identify the original public version. Zenodo [10.5281/zenodo.23950753](https://doi.org/10.5281/zenodo.23950753) identifies v0.9.2. Cite v0.10.1 using its fixed GitHub Release or the matching version DOI once that version is public on Zenodo. The [Zenodo version series](https://doi.org/10.5281/zenodo.23788193) lists the archived versions.
 
@@ -36,7 +36,7 @@ Existing work was checked before compilation. The National Library of Public Inf
 
 ## What is included
 
-The current dataset contains **81,673 source-observation records**, including **206 explicitly missing cells**, **1,451 cells left blank in the original publications**, and **8,163 original markers or anomalous literals**. The original publication versions remain separately identifiable. A record count is not a count of libraries, and the entire dataset must not be summed as one total.
+The current dataset contains **81,985 source-observation records**, including **207 explicitly missing cells**, **1,451 cells left blank in the original publications**, and **8,175 original markers or anomalous literals**. The original publication versions remain separately identifiable. A record count is not a count of libraries, and the entire dataset must not be summed as one total.
 
 | Source family | Compiled scope | Records |
 | --- | --- | ---: |
@@ -50,6 +50,10 @@ The current dataset contains **81,673 source-observation records**, including **
 | Later DGBAS national published statistics | Full table 4-22 in the 113 and 114 editions. National annual rows cover 2010–2025 across editions. Institution and county/city rows keep an unknown data year where the original leaves it blank | 624 |
 | Local official published statistical facts | The listed publications for New Taipei, Tainan, Taoyuan, Changhua, Kaohsiung, and Taipei, 2006–2021; national/county-city/district/branch and annual/monthly figures remain separate; unstated years are stored separately | 18,230 |
 | Ministry of Education historical public-library statistics | Social-education table 3 for 1994–2009, plus 2005–2025 establishment and 2006–2025 county/city sheets. Original National Central Library and public-library headings are preserved | 18,680 |
+| NLPI November 2026 e-book platform | Annual, monthly and cumulative rows from the platform’s 22 geographic categories | 3,564 |
+| Tainan 2025 public-library annual reports | Complete holdings and circulation source tables | 376 |
+| Taichung municipal statistical bulletin, September 2026 | Four library columns, with annual, monthly and comparison rows kept separate | 96 |
+| NLPI institution-level circulation, 2013–2024 | All 18 indicators per year as published by NLPI | 216 |
 
 For batch-level cell counts, data years, editions, and the exact tables or original-text scope, see the [reviewed historical batches](docs/historical-batches.md) and [COVERAGE.md](COVERAGE.md).
 
@@ -69,7 +73,7 @@ For this series, consult the [official query page](https://winstacity.dgbas.gov.
 
 ## Download and read the data
 
-[Version and complete downloads](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.11.0) · [Read JSONL by year](data/by_year/index.json)
+[Version and complete downloads](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.12.0) · [Read JSONL by year](data/by_year/index.json)
 
 The public copies remove unrelated contact fields from 22 original files and provide statistical projections with separate hashes. Original source URLs, source-file SHA hashes, and every statistical value are retained. See [the distinction between public copies and source originals](docs/PUBLICATION.md).
 
@@ -77,9 +81,9 @@ The public copies remove unrelated contact fields from 22 original files and pro
 
 - [Public lightweight chart explorer](https://poplolioi11.github.io/tw-public-library-statistics/): browse directly, share query URLs, and follow each record back to its official source.
 - [Line charts and question-based source selection](site/phase3.html#line-charts); [all original-publication series](site/phase2.html#line-charts); [record-level original values](site/index.html).
-- [JSONL](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.11.0/observations.jsonl.gz): one complete observation per line, suitable for programs and AI-assisted work.
-- [CSV](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.11.0/observations.csv.gz): the same formal observations, suitable for spreadsheet tools.
-- [SQLite](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.11.0/library_statistics.sqlite.gz): the same formal observations; the table is named `observations`.
+- [JSONL](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.12.0/observations.jsonl.gz): one complete observation per line, suitable for programs and AI-assisted work.
+- [CSV](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.12.0/observations.csv.gz): the same formal observations, suitable for spreadsheet tools.
+- [SQLite](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.12.0/library_statistics.sqlite.gz): the same formal observations; the table is named `observations`.
 - [Observation schema](data/combined/observation.schema.json), [indicator list](data/combined/indicators.json), and [data-package descriptor](datapackage.json).
 - [AI and analysis instructions](AI_USAGE.md), [rights and licenses](LICENSE.md), [machine-readable entry point](llms.txt), and [supplementary documentation](docs/).
 

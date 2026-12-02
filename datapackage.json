@@ -1,7 +1,7 @@
 {
   "name": "tw-public-library-statistics",
   "title": "臺灣公共圖書館跨年度統計",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "description": "已驗證可得來源的全量整理；不是宣稱臺灣所有年代、所有縣市與每一圖書館都已完整。",
   "licenses": [
     {
@@ -16,7 +16,7 @@
       "format": "csv",
       "encoding": "utf-8-sig",
       "compression": "gzip",
-      "hash": "sha256:6e50f3bbaa139701d0fd271c33f975fe7a0dafee2a1f60d59b1bc630e223bb0f"
+      "hash": "sha256:6cd636865bb9e877347990dbc5f486898840179c96cbb6f2aed8c4aa47ef40a3"
     },
     {
       "name": "observations-jsonl",
@@ -29,7 +29,7 @@
       "path": "data/combined/library_statistics.sqlite.gz",
       "format": "sqlite",
       "compression": "gzip",
-      "hash": "sha256:df731f6c1a96ff28572c4f925aeef7897c8163952363ad0e0058253251949dce"
+      "hash": "sha256:cedececa4ad9e6ace00e7533c8f98c4feb3a749592f5bcfefcda63b7e6cb3250"
     },
     {
       "name": "phase1_authority_checks-csv",
@@ -63,28 +63,28 @@
       "name": "phase1_raw_source_profiles-csv",
       "path": "derived/phase1_raw_source_profiles.csv",
       "format": "csv",
-      "hash": "sha256:fcd28e3ecc35b2b0624e222b3664a7ee288c38f59fead936ea3b0f6f93a442c9",
+      "hash": "sha256:8af810654139ca53160434b5aa937977a9d1b100e8c8be7253e85e720e97ad3e",
       "layer": "source_inventory"
     },
     {
       "name": "phase1_raw_source_profiles-jsonl",
       "path": "derived/phase1_raw_source_profiles.jsonl",
       "format": "jsonl",
-      "hash": "sha256:563d887a63053900011fb198bd0552354b18681ccfdca53b868a2df667c34192",
+      "hash": "sha256:1eed3dcd514844a525e51407df1612759212deddd4d1c3bea948bebc68e2b5fb",
       "layer": "source_inventory"
     },
     {
       "name": "phase1_discovery_matrix-csv",
       "path": "derived/phase1_discovery_matrix.csv",
       "format": "csv",
-      "hash": "sha256:33f37b23bac5d74beb6d93204b5b860aa9aa3863e6b957b30c89782127334ec8",
+      "hash": "sha256:be42da35b046c4aa07d79ac0afbb2dfb883d410cdab30d2e9203ae37a9f345c3",
       "layer": "source_inventory"
     },
     {
       "name": "phase1_discovery_matrix-jsonl",
       "path": "derived/phase1_discovery_matrix.jsonl",
       "format": "jsonl",
-      "hash": "sha256:d0fd0bfb396dcab7b4bb23807df8e8b04c7a478aa2b7cf215e606bcbad525d64",
+      "hash": "sha256:e0d5e764cbd84f1845ce8c7af1f25f465fdc5d43ab42979d89bde354c795e68d",
       "layer": "source_inventory"
     },
     {
@@ -203,7 +203,7 @@
       "format": "csv",
       "compression": "gzip",
       "layer": "source_selection_annotations; not additional operational statistics",
-      "hash": "sha256:71f217aa7447e9b73393db4f789dd161b7d3cca33dafb15a6ee91754a7755b50"
+      "hash": "sha256:e599a6b36b967c905f8cbd25fbbbd3574d0cbc0ae32259e5a8e153e81ade6795"
     },
     {
       "name": "phase3-record_routes-jsonl",
@@ -211,7 +211,7 @@
       "format": "jsonl",
       "compression": "gzip",
       "layer": "source_selection_annotations; not additional operational statistics",
-      "hash": "sha256:479c18ec6ec754498bcf59477ef60fcf6767f8581f8b1e24fdef68bee83cd5c4"
+      "hash": "sha256:1dd14780b9fbadf277f2e749d4a417d3ba0d2d52d23d83cb5497128cf9c35b2a"
     },
     {
       "name": "phase3-candidate_decisions-csv",
@@ -266,7 +266,7 @@
       "path": "derived/phase3/selection.sqlite",
       "format": "sqlite",
       "layer": "source_selection_annotations",
-      "hash": "sha256:612ed64b7f76a5848beb231ebe6257801e84ecea991ad207e269a01cf0957f2b"
+      "hash": "sha256:41c1bc28fdbcbc8e30221e414283b4e190ec8b3f6d6bd80e9628866f0787a329"
     }
   ],
   "homepage": "https://github.com/poplolioi11/tw-public-library-statistics",
