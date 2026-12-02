@@ -746,6 +746,73 @@
         "raw/ncl-early-89"
       ],
       "scope": "89卷公共圖書館章表3-1、3-4、3-5、3-6，1997、1999及跨時點調查原表，保留舊行政區及原註。"
+    },
+    {
+      "id": "nlpi_ebook_202611",
+      "review_status": "source_reviewed",
+      "script": "build_dec2026_sources.py",
+      "args": [
+        "--batch",
+        "nlpi_ebook_202611"
+      ],
+      "adapter_kind": "canonical_observations_jsonl",
+      "canonical_jsonl": "derived/nlpi_ebook_202611_observations.jsonl",
+      "derived_csv": "derived/nlpi_ebook_202611_long.csv",
+      "inputs": [
+        "raw/nlpi-ebook-202611/november.odt"
+      ],
+      "dependencies": [
+        "scripts/build_nov2026_sources.py",
+        "scripts/build_nov28_sources.py",
+        "scripts/build_discovered_20261028.py",
+        "scripts/discovered_20261028_canonical_columns.json"
+      ],
+      "outputs": [
+        "derived/nlpi_ebook_202611_long.csv",
+        "derived/nlpi_ebook_202611_observations.jsonl",
+        "raw/nlpi-ebook-202611/documents.json",
+        "raw/nlpi-ebook-202611/definition-evidence.json",
+        "raw/nlpi-ebook-202611/source_cells.jsonl",
+        "raw/nlpi-ebook-202611/verification.json"
+      ],
+      "raw_directories": [
+        "raw/nlpi-ebook-202611"
+      ],
+      "scope": "國資圖115年11月版電子書平台報表，22縣市年度、各月與兩個累計序列共3,564原格；平台分類，保留原報比率錯誤。"
+    },
+    {
+      "id": "tainan_library_2025",
+      "review_status": "source_reviewed",
+      "script": "build_dec2026_sources.py",
+      "args": [
+        "--batch",
+        "tainan_library_2025"
+      ],
+      "adapter_kind": "canonical_observations_jsonl",
+      "canonical_jsonl": "derived/tainan_library_2025_observations.jsonl",
+      "derived_csv": "derived/tainan_library_2025_long.csv",
+      "inputs": [
+        "raw/tainan-library-2025/collection.csv",
+        "raw/tainan-library-2025/circulation.csv"
+      ],
+      "dependencies": [
+        "scripts/build_nov2026_sources.py",
+        "scripts/build_nov28_sources.py",
+        "scripts/build_discovered_20261028.py",
+        "scripts/discovered_20261028_canonical_columns.json"
+      ],
+      "outputs": [
+        "derived/tainan_library_2025_long.csv",
+        "derived/tainan_library_2025_observations.jsonl",
+        "raw/tainan-library-2025/documents.json",
+        "raw/tainan-library-2025/definition-evidence.json",
+        "raw/tainan-library-2025/source_cells.jsonl",
+        "raw/tainan-library-2025/verification.json"
+      ],
+      "raw_directories": [
+        "raw/tainan-library-2025"
+      ],
+      "scope": "臺南市文化局114年館藏、借閱兩報完整376格，館別、總計、留白與原報加總差各別保留。"
     }
   ]
 }

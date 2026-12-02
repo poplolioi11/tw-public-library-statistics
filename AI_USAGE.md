@@ -12,7 +12,7 @@
 
 先讀 `data/combined/summary.json`、`coverage.json`、`indicators.json` 與 `observation.schema.json`。`data/observations.*`、`data/component_records.jsonl` 和 `derived/` 是組件或中間結果，可能保留重複；不得再併入正式入口。資料筆數不是館數。
 
-目前 77,733 筆來源觀測紀錄，含 206 格明示缺值、1,445 格原印留白、8,151 格原印符號或異常字串。不同出版版本各自保存。紀錄數不是圖書館間數，也不能整表相加。「所列來源全量」不等於所有縣市、所有年度或每間館完整。缺口不表示官方沒有公布。
+目前 81,673 筆來源觀測紀錄，含 206 格明示缺值、1,451 格原印留白、8,163 格原印文字狀態及不同出版版本。紀錄數不是圖書館間數，也不能整表相加。「所列來源全量」不等於所有縣市、所有年度或每間館完整。缺口不表示官方沒有公布。
 
 ## 先選來源，再選可比較的觀測
 
@@ -34,8 +34,10 @@
 | 主計總處縣市公共館數 | 1998–2025年官方重編地域；來源含國家圖書館，缺值不補0；`dgbas-county-library-Z091101a029` |
 | 地方政府開放歷史表 | 新竹市、臺中市已確認系列；保留原年／月期間與館藏地 |
 | 主計總處後續全國出版統計 | 2010–2025年113、114年版統計年鑑表4-22；全國含國家圖書館，機關／縣市列未逐列印年者保留未知；`discovered-dgbas-yearbook-113-t4-22`、`discovered-dgbas-yearbook-114-t4-22` |
+| 國資圖電子書服務平台縣市會員統計 | 115年11月發布版的22縣市歷史年度、當月與累計值；平台縣市歸類與去重口徑未明示；`discovered-nlpi-ebook-members-202611-tannual`、`discovered-nlpi-ebook-members-202611-tmonthly-and-cumulative` |
 | 地方官方出版統計事實 | 2006–2021年所列新北、臺南、桃園、彰化、高雄及臺北原刊；全國／縣市／行政區／分館與年／月分開，未明年另存 |
 | 教育部歷史公共館統計 | 1994–2009年社3全國表與2005–2025年設立別／2006–2025年縣市別原工作簿分列，國家圖書館欄依原表；`discovered-moe-16years-T403-t3`、`discovered-moe-library-ods-tcounty`、`discovered-moe-library-ods-testablishment` |
+| 臺南市公共圖書館年度營運統計 | 2025年館別館藏與借閱兩完整原表；分館與原報合計分列；`discovered-tainan-library-2025-circulation-tcirculation`、`discovered-tainan-library-2025-collection-tcollection` |
 
 2012年原文中每人購書／擁書／借閱比率分別列22／22／22縣市；館員服務人口只列21縣市，未列連江縣。國圖102卷及國資圖同口徑完整22縣市核心原表仍未取得，不由原報比率反算。閱讀報告所列年度表為全國彙總。 教育部「101縣」工作表另有2012年22縣市原量；使用時保留教育部的母體、原表行政區、單位與缺值。 2015原刊部分縣市標籤未確認、兩列均印金門，保留183筆標籤不確定觀測，不補成連江或硬接現行界線。 其他原刊地理標籤疑義按資料年分列：2024年36格；原印名稱與數字保留，這些格不計為已確認縣市覆蓋。 2015表17標題「場次」與正文「人次」衝突，161格單位保留null及source_heading_conflict_unresolved；人次僅是unit_interpretation_candidate，不是已確認單位。 其他原欄頭與正文計量口徑衝突：2005年51格；unit留空，原單位與出處另存，不視為純圖書冊數。 原表人數／人次的計數口徑未釐清之格位保留unit=null：2005年3格、2016年23格；unit_raw照原欄頭保留。
 
@@ -43,7 +45,7 @@
 
 ### 數值與缺值
 
-- `value IS NULL` 必須同讀 `value_status` 與 `raw_value`。本版 `206` 格 `not_available_in_source` 保留明示缺值符號，`1445` 格 `source_blank` 保留原刊留白，`8151` 格 `source_marker` 保留原印「無」「未新增」「未統計」等文字狀態；這些文字不自行改成0或推定不適用，均不推算補值。
+- `value IS NULL` 必須同讀 `value_status` 與 `raw_value`。本版 `206` 格 `not_available_in_source` 保留明示缺值符號，`1451` 格 `source_blank` 保留原刊留白，`8163` 格 `source_marker` 保留原印「無」「未新增」「未統計」等文字狀態；這些文字不自行改成0或推定不適用，均不推算補值。
 - `raw_value` 保留原表字串與註腳標記；例如 `79a` 的數值為79，`source_cell_annotation` 保留a，須同讀 `source_footnotes_raw`／`source_footnotes_status`。`quality_flags` 可為單一代碼或原組件保留的JSON陣列字串；不把單純多層合計旗標當成數值錯誤。
 - `raw_value` 保留原表字串；`value` 的小數可能使用十進位字串。SQLite 的 `value` 欄是文字型別，分析前須明確選定解析規則，不能以不受檢查的轉型把異常字串變成零。
 - 原報 `0` 未必是已確認的真零；讀 `zero_interpretation`、註腳及資料蒐集範圍。
@@ -213,7 +215,7 @@ source_series_only可作單期原來源事實，不獲得跨年連線許可。�
 <!-- BEGIN discovered-20261028 -->
 ## 2026-10-28官方原表入庫批次
 
-v0.10.1沿用2026-10-28已入庫的20,358個原格，來自12份官方原件的完整指定表及續頁；這不是本次中繼資料修訂新增的觀測。早期年鑑2001–2004、教育部1994–2009、主計2010–2024全國原表，以及新北、臺南、桃園、彰化、高雄和臺北所列原刊分開保存。高雄含表3-2全部52頁、各館年度及12個月；臺北本批僅2012年12月。
+v0.11.0沿用2026-10-28已入庫的20,358個原格，來自12份官方原件的完整指定表及續頁；這不是本次中繼資料修訂新增的觀測。早期年鑑2001–2004、教育部1994–2009、主計2010–2024全國原表，以及新北、臺南、桃園、彰化、高雄和臺北所列原刊分開保存。高雄含表3-2全部52頁、各館年度及12個月；臺北本批僅2012年12月。
 
 新增格包含14,540個數值、427個原刊留白、5,391個原刊符號／複合格；467格期間未確認。原格數不是館數，合計、分項、年合計與月值不得整表相加。原年份不明不填出版年；原件缺值不補0。新北館藏2010前後分段；高雄年度館藏／期刊彙計與借閱率口徑未明，不當年底庫存趨勢。
 
@@ -264,7 +266,7 @@ v0.10.1沿用2026-10-28已入庫的20,358個原格，來自12份官方原件的�
 <!-- BEGIN lightweight-site -->
 ## 輕量網站不是新的分析資料
 
-網站 https://poplolioi11.github.io/tw-public-library-statistics/ 的JSON分檔投影既有合格圖表與明列的完整來源表批次，不代表全部96,342個量化紀錄。AI正式分析仍依本文件原讀取入口。畫點值可能沿用第二階段已核單位尺度；`original_value`、`raw_value`、`original_unit`與`facets`仍留原量及口徑。`source_url`／`source_sha256`／`source_locator`／`source_version_id`不改，動態查詢另附`official_url`與重現提示。不得把網站顯示值或內容雜湊檔名誤當官方原件SHA。
+網站 https://poplolioi11.github.io/tw-public-library-statistics/ 的JSON分檔投影既有合格圖表與明列的完整來源表批次，不代表全部100,282個量化紀錄。AI正式分析仍依本文件原讀取入口。畫點值可能沿用第二階段已核單位尺度；`original_value`、`raw_value`、`original_unit`與`facets`仍留原量及口徑。`source_url`／`source_sha256`／`source_locator`／`source_version_id`不改，動態查詢另附`official_url`與重現提示。不得把網站顯示值或內容雜湊檔名誤當官方原件SHA。
 
 
 國圖94年卷24筆單期統計另用 `?batch=ncl94-statistics` 按需讀取，與跨年數列分開。`mode=batch` 的 `records` 逐筆保留正式 `observation_id`、原值、單位狀態、主量／填答館數角色、期間及原母體；`lines=[]`。原件與網站投影各驗自己的SHA；不得由同年不同指標或子群畫時間折線。人工抽樣核讀與雙校尚未完成。

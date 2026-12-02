@@ -139,6 +139,10 @@ def validate_value_semantics(record: dict, identifier: str) -> None:
     """Validate missingness against the original representation, never its label alone."""
     value, raw, status = record["value"], record["raw_value"], record.get("value_status")
     text = raw.strip() if isinstance(raw, str) else None
+    if text == "#DIV/0!":
+        require(value is None and status == "source_marker" and reviewed_non_scalar_literal(record),
+                f"{identifier}: spreadsheet display errors require an exact reviewed null source cell")
+        return
     if text in {"無", "未新增", "未統計"}:
         require(value is None and status == "source_marker", f"{identifier}: literal source text must retain source_marker, not zero or a claimed missingness reason")
     if value is None:

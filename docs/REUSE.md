@@ -29,4 +29,4 @@ star／fork記錄平台互動，下載量記錄附件取用，issue記錄回饋�
 
 v0.10.0 請引用[固定 GitHub Release](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.10.0)。v0.10.0 尚無已核實的 Zenodo 版本 DOI。使用 v0.9.2 時，可引用其 [Zenodo 版本 DOI](https://doi.org/10.5281/zenodo.23950753)。
 
-v0.10.1 請引用[固定 GitHub Release](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.10.1)及實際使用的官方原表。Zenodo 採[同一版本系列](https://doi.org/10.5281/zenodo.23788193)，公開後引用資料版本相符的 Zenodo 版本 DOI。逐表範圍、頁表列欄與驗證界線見[本版來源覆核](source-refresh-20261128.md)。
+v0.11.0 請引用[固定 GitHub Release](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.11.0)及實際使用的官方原表。Zenodo 採[同一版本系列](https://doi.org/10.5281/zenodo.23788193)；引用時選擇實際使用的版本 DOI。

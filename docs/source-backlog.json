@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-03",
   "purpose": "有來源的後續批次清單；完成度優先，不以縣市數量代表完整度。",
   "scope_claims": [
     "2011–2025已完整的是公開10類全國圖表。",
@@ -6711,7 +6711,9 @@
         "raw/ncl-reading-2025/extraction-metadata.json",
         "raw/dgbas-yearbook-114/documents.json",
         "raw/ncl-early-1985/documents.json",
-        "raw/ncl-early-89/documents.json"
+        "raw/ncl-early-89/documents.json",
+        "raw/nlpi-ebook-202611/documents.json",
+        "raw/tainan-library-2025/documents.json"
       ],
       "completed_other_layer": [
         {
@@ -9602,7 +9604,7 @@
     }
   },
   "phase1_inventory": {
-    "version": "0.10.1",
+    "version": "0.11.0",
     "scope": "22 current counties x4 roles; bounded source-entry survey, not exhaustive all-history ingestion",
     "authority_slots": 88,
     "candidates": 440,
@@ -9989,7 +9991,8 @@
         },
         "official_url": "https://www.ncl.edu.tw/files/file_pool/1/0Q083565690358881489/d5d8b3d1-b854-413a-935d-b14a780c3f2b.pdf",
         "source_sha256": "cd394d40fb89fb9e0624513adecc95b6642669ae21898a01168410f2a7cb040c",
-        "batch_metadata": "raw/ncl-early-89/verification.json"
+        "batch_metadata": "raw/ncl-early-89/source_cells.json",
+        "independent_table_3_1_evidence": "raw/ncl-early-89/ncl89-table3-1-independent-visual-review.json"
       }
     ],
     "remaining_gaps_and_candidates": [
@@ -10035,5 +10038,35 @@
       "ncl_second_yearbook_1985_table_1": "whole_public_library_subgroup_ingested",
       "ncl_89_yearbook_public_libraries": "complete_tables_3_1_3_4_3_5_3_6_ingested"
     }
+  },
+  "source_refresh_20261203": {
+    "version": "0.11.0",
+    "canonical_records_added": 3940,
+    "publication_date_local": "2026-12-03",
+    "completed_scope": {
+      "nlpi-ebook-members-202611": 3564,
+      "tainan-library-2025-collection": 235,
+      "tainan-library-2025-circulation": 141
+    },
+    "method_and_limits": "docs/source-refresh-20261203.md",
+    "remaining_candidates": [
+      {
+        "title": "臺中市115年9月統計月報表42圖書館四欄",
+        "status": "official_original_confirmed_not_ingested",
+        "official_url": "https://www.dbas.taichung.gov.tw/media/1490440/11509%E7%B5%B1%E8%A8%88%E6%9C%88%E5%A0%B1.pdf#page=42"
+      },
+      {
+        "title": "國資圖流通服務統計2013–2024",
+        "status": "official_original_confirmed_not_ingested",
+        "official_url": "https://data.gov.tw/dataset/26373"
+      },
+      {
+        "title": "國資圖102年年報表7–11",
+        "status": "official_archive_matches_verified_copy_not_ingested",
+        "official_url": "https://www.nlpi.edu.tw/Publications/libpub/3bed8c5e-8fba-486a-ba5c-7b6915540a67"
+      }
+    ],
+    "human_sample_reading_completed": false,
+    "human_double_collation_completed": false
   }
 }

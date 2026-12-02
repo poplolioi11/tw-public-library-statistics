@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "version": "0.10.1",
+  "version": "0.11.0",
   "parent": "derived/phase2/annotations.jsonl.gz",
-  "records": 96342,
+  "records": 100282,
   "partitions": [
     {
       "layer": "canonical",
@@ -205,146 +205,146 @@
     {
       "layer": "canonical",
       "comparison_year": 2011,
-      "records": 1951,
+      "records": 2083,
       "jsonl": "derived/phase2/by_year/canonical/2011.jsonl",
       "csv": "derived/phase2/by_year/canonical/2011.csv",
-      "jsonl_sha256": "79059af743a7317a95acb811b8c25595a172fe0565191233fcc89245f255435c",
-      "csv_sha256": "06d4cee920843e64b2cc802d9fdd3970ec2da14c466529601200cc82dd49f66c"
+      "jsonl_sha256": "37b6357e9aea6f4da9cc6197de4b54506d5d26ccd44280f490a050c39e15a1b1",
+      "csv_sha256": "9d3e2c06d65936142890c225c6fe14b7a1f388f294d8b3949a0ea58b714d4d49"
     },
     {
       "layer": "canonical",
       "comparison_year": 2012,
-      "records": 18677,
+      "records": 18809,
       "jsonl": "derived/phase2/by_year/canonical/2012.jsonl",
       "csv": "derived/phase2/by_year/canonical/2012.csv",
-      "jsonl_sha256": "2e1c6cf75a8e69b13d7c76adf5cf630b5216e8067343fbf42c9e062ed4b955e0",
-      "csv_sha256": "9d8718db766fccf0b3c535e71bf1ba87621f2e86fc4e0380108d300b02fa6e66"
+      "jsonl_sha256": "158d630ce3f61c5361ea1f0b2d0703881d0eace13875b670144b058a9ba746cf",
+      "csv_sha256": "8e11b1b2fab7f2d06aac067814bb8ce4ac9b20c3e22edceedc5580ed2e7c612d"
     },
     {
       "layer": "canonical",
       "comparison_year": 2013,
-      "records": 1759,
+      "records": 1891,
       "jsonl": "derived/phase2/by_year/canonical/2013.jsonl",
       "csv": "derived/phase2/by_year/canonical/2013.csv",
-      "jsonl_sha256": "6fb829b25d41346bfce2c0b222df4e6381a38952249b5a0b87884a250e4d833b",
-      "csv_sha256": "b643b6cac0890eaf09ba1bdefec0202526dbfcfb9cd582271d30581dd901e875"
+      "jsonl_sha256": "4e828ef2a04941338e2e835afb2ffd69d7c33d2118c6be7334c62a4b27e3e8ed",
+      "csv_sha256": "e690de06de947108126337bbed284b4f7667fc4e1aa7826b193593d69f8a7083"
     },
     {
       "layer": "canonical",
       "comparison_year": 2014,
-      "records": 1867,
+      "records": 1999,
       "jsonl": "derived/phase2/by_year/canonical/2014.jsonl",
       "csv": "derived/phase2/by_year/canonical/2014.csv",
-      "jsonl_sha256": "7043071bc040d28e68784289fcbf8f984d1c1e7e2afcf076b4ab358d76216f77",
-      "csv_sha256": "06d14dfdb6b6da150f9a50a1050368f1424b7a0a986c83f262776919fbecf4db"
+      "jsonl_sha256": "21a22d9138dd664e378cc3d2849f7a27797f718f2f85844f6a6ba454567cd6d5",
+      "csv_sha256": "aded3aec28bb67a07ba7d96c1b2287b1844a0e1eb9d2f91e48412879964049a5"
     },
     {
       "layer": "canonical",
       "comparison_year": 2015,
-      "records": 2189,
+      "records": 2321,
       "jsonl": "derived/phase2/by_year/canonical/2015.jsonl",
       "csv": "derived/phase2/by_year/canonical/2015.csv",
-      "jsonl_sha256": "cb61fd3d237496458aa85bd1f1e0be2be0af56f567cf3776894d2e98c47e8def",
-      "csv_sha256": "a9fe1c748f27fa983c56cd2dd2be7993a64e5f0706da182b4ea18af26acf4001"
+      "jsonl_sha256": "bd31212abb067477e9915110455f1dbeea0338c3e53a2744468e5520d3b4ce08",
+      "csv_sha256": "4dc875b27a983c8b0661229c1e320196b78a86fbebef319121c5a27bf19ed4db"
     },
     {
       "layer": "canonical",
       "comparison_year": 2016,
-      "records": 3042,
+      "records": 3174,
       "jsonl": "derived/phase2/by_year/canonical/2016.jsonl",
       "csv": "derived/phase2/by_year/canonical/2016.csv",
-      "jsonl_sha256": "5439c6d95e4309a07e7ceba9d2a4e25350e7ecdc4a60a9d09c827a3e37acbeb1",
-      "csv_sha256": "f3d16b88b430ae8fac7503f3a6cd493fa53fb61632964c42475562105408758b"
+      "jsonl_sha256": "7cb2208ce4d3497c1a8eec6e7bdfc3add54816bc17ed9f358aee69e3936b3775",
+      "csv_sha256": "5e7b2887217b2a265a295ef9faea878c894b898b0fcc7830d0b8dc325095c0b8"
     },
     {
       "layer": "canonical",
       "comparison_year": 2017,
-      "records": 3194,
+      "records": 3326,
       "jsonl": "derived/phase2/by_year/canonical/2017.jsonl",
       "csv": "derived/phase2/by_year/canonical/2017.csv",
-      "jsonl_sha256": "d0920aa7ed2bb4a59cf9f4fd071b7a1e69749c37eea0f3a63caa0be54922d2d7",
-      "csv_sha256": "196f1130db8a233984e1c8fd309a41659e26deffcaae7abe3b2b7dd265a4a478"
+      "jsonl_sha256": "999685eda7d9ada7ab78be5bb9a8082742c2cae7aad2c469fea73c7a81f7375e",
+      "csv_sha256": "e063b3bf3a428d029cb132dec07baf4d1a06b39d106a3dda4cdde0cb1c6d4dc5"
     },
     {
       "layer": "canonical",
       "comparison_year": 2018,
-      "records": 3382,
+      "records": 3514,
       "jsonl": "derived/phase2/by_year/canonical/2018.jsonl",
       "csv": "derived/phase2/by_year/canonical/2018.csv",
-      "jsonl_sha256": "31ccce321431add74dbfbe412fb09c552eb6fecd60de68f664196f3672e01e96",
-      "csv_sha256": "94da283cfd16822662eb043d8e07f939fb6778fab0eea32adc37799ed82a3bd0"
+      "jsonl_sha256": "84f67f7a3258e0c56a39991167a2fd4ae1263a0f26102a5942355219dba1399f",
+      "csv_sha256": "78d719d2c5fb4722c0affdb90d90532400c9cd8858a911809ff435ba12e277ad"
     },
     {
       "layer": "canonical",
       "comparison_year": 2019,
-      "records": 3330,
+      "records": 3462,
       "jsonl": "derived/phase2/by_year/canonical/2019.jsonl",
       "csv": "derived/phase2/by_year/canonical/2019.csv",
-      "jsonl_sha256": "f8381e6370a50b25bd511be974805de5036b30956f657219dacd293c8bd71a5d",
-      "csv_sha256": "2b4ec8f943d0f9b07ede7994ba1e603603ba405a7074c46d19d1a51783662a61"
+      "jsonl_sha256": "5d9e7d8af014e743d12f4a427f2dc7e3026faac99bae17e6be523d55623355e2",
+      "csv_sha256": "36bf4c997dbdeb8b75d780dc08821d98465f40bb950a40b8965f4c230e8beee7"
     },
     {
       "layer": "canonical",
       "comparison_year": 2020,
-      "records": 3617,
+      "records": 3749,
       "jsonl": "derived/phase2/by_year/canonical/2020.jsonl",
       "csv": "derived/phase2/by_year/canonical/2020.csv",
-      "jsonl_sha256": "bfc1a5a1ff2fd623d4ee70070e7792417ee8a4329e69d9fb2af1af31a857f622",
-      "csv_sha256": "72a7d1c576ed4f07dd92aee0b99d03c863c0761a0473e9e2bffeeb3dd652cd8e"
+      "jsonl_sha256": "ef5d524b496a1f8ce088e23b4f3e90e7002d4f480b95159bbccdfa4383ae4e20",
+      "csv_sha256": "ae95ad4ab82ec6a5278858dbae61b5a2dc5d24e1d1abc9b24b67029dcaccdfd3"
     },
     {
       "layer": "canonical",
       "comparison_year": 2021,
-      "records": 3608,
+      "records": 3740,
       "jsonl": "derived/phase2/by_year/canonical/2021.jsonl",
       "csv": "derived/phase2/by_year/canonical/2021.csv",
-      "jsonl_sha256": "b0708556ebbd2cba8da25d418251ae2a1793233f1a0b0e10e076480bbace927e",
-      "csv_sha256": "29ea7435b962ba789e3ce1153def8312b6a0647e78e263d950489b7b9697f180"
+      "jsonl_sha256": "aeae17b782130d95b772ad945b82e8000fcf4ed6973e0fa450a6c4d01d028719",
+      "csv_sha256": "74b96132c66801d0305e4b2de818801882a8610bc71691e50ccc040b182e6501"
     },
     {
       "layer": "canonical",
       "comparison_year": 2022,
-      "records": 3857,
+      "records": 3989,
       "jsonl": "derived/phase2/by_year/canonical/2022.jsonl",
       "csv": "derived/phase2/by_year/canonical/2022.csv",
-      "jsonl_sha256": "b360a768956823603aa29f97dafbf8019a8c86533c16dec2487f0992fa1ecbef",
-      "csv_sha256": "4c7c1510d721e58db145a7d3160db8ac857d49b365ffbd1116732517d117e6a8"
+      "jsonl_sha256": "b49e627e2f7d46f71dfa19624c51f3be519e5520e6ae03f0741e3ff629056b57",
+      "csv_sha256": "935cda863bbe68d89e19ed929e28ff42bc13f46b5bb3e7fcbc9bbaadb9848f2b"
     },
     {
       "layer": "canonical",
       "comparison_year": 2023,
-      "records": 6170,
+      "records": 6302,
       "jsonl": "derived/phase2/by_year/canonical/2023.jsonl",
       "csv": "derived/phase2/by_year/canonical/2023.csv",
-      "jsonl_sha256": "5653b671103bf3a5d6c5b5a3db13eff6f7e9edc4c2fe91d14f00d5127778a278",
-      "csv_sha256": "890a39bdc98715286f26cb787e2ac49f1860c42e7d5a24b80ccce6757bb0552b"
+      "jsonl_sha256": "2e19b383f9052a405d5a7be0c22e91c8f8a8f63a2470fba4f1c9fe83d8e38dc2",
+      "csv_sha256": "2ff84c58f4f860893b244fddcaa2e3e2c8a4c0c49f3bb32230a48709c1ef29ba"
     },
     {
       "layer": "canonical",
       "comparison_year": 2024,
-      "records": 4035,
+      "records": 4167,
       "jsonl": "derived/phase2/by_year/canonical/2024.jsonl",
       "csv": "derived/phase2/by_year/canonical/2024.csv",
-      "jsonl_sha256": "fe89e31b33d13c4e8435a75c79a860af2689127522dca4076a74d0def7cc4200",
-      "csv_sha256": "3840ec0f878b55ebb3c5a7f619795ba34aa25ea9e5c8ec3d7fbd57703283261d"
+      "jsonl_sha256": "7faddbb4d93fd50452d863f8363f3136fedca2a5665f36584b45906e34e6d034",
+      "csv_sha256": "71da56197797b78d8c46780fe23fa8a320f3bfbcf7acc9b8c6e48c85bd83fcb2"
     },
     {
       "layer": "canonical",
       "comparison_year": 2025,
-      "records": 2819,
+      "records": 3327,
       "jsonl": "derived/phase2/by_year/canonical/2025.jsonl",
       "csv": "derived/phase2/by_year/canonical/2025.csv",
-      "jsonl_sha256": "dcf0eebba62989d4c0b121838b9bfe7393c4e5909f44bbc08ed040198aeb2a5f",
-      "csv_sha256": "49e6349054cd7a8a2d4fe7b4d3495d93b65927de77eeadc1202f87e71184b8e1"
+      "jsonl_sha256": "cc9101821d1593598955920d22a6e94e62b3a72c6898e4541bbde4848f64d438",
+      "csv_sha256": "278e1382958ff46224afc44a992f8482e693de806db680783fab72fd9de32428"
     },
     {
       "layer": "canonical",
       "comparison_year": 2026,
-      "records": 1152,
+      "records": 2736,
       "jsonl": "derived/phase2/by_year/canonical/2026.jsonl",
       "csv": "derived/phase2/by_year/canonical/2026.csv",
-      "jsonl_sha256": "05877118e750ac0cb57367a3b490b2d8a9d9b0c3ec36241384697aa7a65a4713",
-      "csv_sha256": "7d30288805f20c052ad81ea3e673d6b8d58e04cb1cf8e347ec3152bfbcdec8e8"
+      "jsonl_sha256": "727f54283829eba459ea276d934369690f7e37f00f76b96a76709ecb6d26e0c9",
+      "csv_sha256": "ea841e18f5b6e358c33d036102e920d1751e11e84c6767d94bcbc88547547158"
     },
     {
       "layer": "local_statistical_cells",

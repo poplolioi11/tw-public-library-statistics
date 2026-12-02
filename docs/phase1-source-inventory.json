@@ -33967,6 +33967,22 @@
       "derived_csv": "derived/ncl_early_89_long.csv",
       "review_metadata": [],
       "completeness_scope": "Only the named table/subset batch; not entire yearbook or all counties/years."
+    },
+    {
+      "cohort_id": "nlpi_ebook_202611",
+      "status": "reviewed_bounded_scope",
+      "source_cells": 3564,
+      "derived_csv": "derived/nlpi_ebook_202611_long.csv",
+      "review_metadata": [],
+      "completeness_scope": "Only the named table/subset batch; not entire yearbook or all counties/years."
+    },
+    {
+      "cohort_id": "tainan_library_2025",
+      "status": "reviewed_bounded_scope",
+      "source_cells": 376,
+      "derived_csv": "derived/tainan_library_2025_long.csv",
+      "review_metadata": [],
+      "completeness_scope": "Only the named table/subset batch; not entire yearbook or all counties/years."
     }
   ]
 }

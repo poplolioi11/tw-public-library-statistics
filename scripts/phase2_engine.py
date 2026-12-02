@@ -9,7 +9,8 @@ import record_io
 ROOT=Path(__file__).resolve().parents[1]
 LAYERS={'canonical':'data/combined/observations.jsonl','local_statistical_cells':'derived/phase1_local_sources_long.jsonl','programme_quantities':'derived/ncl_2005_programmes_long.jsonl'}
 IGNORED_PUBLICATION_FIELDS={'snapshot_distribution','public_evidence_path','public_evidence_sha256','public_projection_policy','original_fields'}
-EVIDENCE_FILES=('research/phase2-ncl-evidence.json','research/phase2-local-evidence.json','research/phase2-nlpi-evidence.json','research/phase2-discovered-evidence.json','raw/ncl94-statistics/definition-evidence.json','raw/ncl-early-statistics/definition-evidence.json','raw/moe-library-ods/definition-evidence.json','raw/ncl-reading-2025/definition-evidence.json', 'raw/dgbas-yearbook-114/definition-evidence.json', 'raw/ncl-early-1985/definition-evidence.json', 'raw/ncl-early-89/definition-evidence.json')
+EVIDENCE_FILES=('research/phase2-ncl-evidence.json','research/phase2-local-evidence.json','research/phase2-nlpi-evidence.json','research/phase2-discovered-evidence.json','raw/ncl94-statistics/definition-evidence.json','raw/ncl-early-statistics/definition-evidence.json','raw/moe-library-ods/definition-evidence.json','raw/ncl-reading-2025/definition-evidence.json', 'raw/dgbas-yearbook-114/definition-evidence.json', 'raw/ncl-early-1985/definition-evidence.json', 'raw/ncl-early-89/definition-evidence.json',
+                'raw/nlpi-ebook-202611/definition-evidence.json', 'raw/tainan-library-2025/definition-evidence.json')
 OPERATION_GUARDS={'sum':'No validated aggregation policy is supplied; totals/components, classifications and versions may overlap.','impute':'Unknown, missing and2012 original-quantity gaps must remain unknown.','infer-unique-people':'Visits/transactions/programme attendance are not independently deduplicated people.','recode-geography':'Original historical geography cannot be renamed or summed into current boundaries without a separate verified crosswalk.','coerce-zero':'Original markers, blanks and display/typed conflicts are not measured zero.','cross-source-splice':'Cross-source historical definition equivalence is not supplied by matching labels or numbers.'}
 def guard_operation(operation):
  if operation in OPERATION_GUARDS:return {'status':'incompatible','requested_operation':operation,'reasons':[OPERATION_GUARDS[operation]],'data_modified':False}
@@ -93,6 +94,20 @@ def unit_info(r,layer,card):
  return {'unit_raw_preserved':r.get('unit_raw') or r.get('unit'),'comparison_unit':normalized,'unit_scale':scale,'unit_audit_status':'literal_suffix_verified' if upgraded else 'original_unit_preserved','unit_audit_basis':basis if scale=='1' else 'exact_decimal_scale_from_explicit_original_unit; '+basis}
 def period_info(r,layer,card):
  state=str(r.get('period_status') or '');basis=str(r.get('period_basis') or '');kind=str(r.get('temporal_kind') or '');year=r.get('data_year');month=None
+ if r.get('source_location_kind')=='odt_emf_display_cell' and is_reviewed(card):
+  month_kinds={'flow_source_month':'monthly_source_statistic',
+               'source_cumulative_cutoff_month':'source_cumulative_cutoff_month',
+               'source_cumulative_anchor':'source_cumulative_anchor'}
+  if kind in month_kinds:
+   code=str(r.get('period_effective') or '')
+   if re.fullmatch(r'[0-9]{4}-(?:0[1-9]|1[0-2])',code) and code[:4]==str(year):
+    return {'comparison_year':year,'comparison_month':int(code[-2:]),'period_kind':month_kinds[kind],
+            'period_audit_status':str(r.get('source_period_interpretation_status') or ''),'period_audit_basis':basis}
+   return {'comparison_year':None,'comparison_month':None,'period_kind':'unresolved',
+           'period_audit_status':'invalid_original_year_month','period_audit_basis':basis}
+  if kind in ('source_year_total_cutoff_unconfirmed','source_latest_cumulative_cutoff_unconfirmed'):
+   return {'comparison_year':year,'comparison_month':None,'period_kind':kind,
+           'period_audit_status':str(r.get('source_period_interpretation_status') or ''),'period_audit_basis':basis}
  if r.get('source_location_kind')=='verified_original_cell' and 'week' in kind:
   return {'comparison_year':None,'comparison_month':None,'period_kind':'weekly_source_quantity','period_audit_status':'weekly_quantity_not_annual_total','period_audit_basis':basis}
  if r.get('source_location_kind')=='verified_original_cell' and basis=='literal_original_year_month' and is_reviewed(card):

@@ -2,6 +2,7 @@
 """Create a single queryable bundle and portable reader from verified component datasets."""
 import csv,datetime,hashlib,html,json,sqlite3,tempfile,zipfile
 from pathlib import Path
+from zoneinfo import ZoneInfo
 import record_io
 ROOT=Path(__file__).resolve().parents[1]
 VERSION=(ROOT/'VERSION').read_text().strip() if (ROOT/'VERSION').exists() else '0.1.0'
@@ -60,7 +61,7 @@ def main():
   items=series_rows.get(item['series_id'],[])
   item['observed_years']=sorted({r['data_year'] for r in items},key=period_year_key);item['unresolved_period_records']=sum(r['data_year'] is None for r in items)
  write_json(target/'indicators.json',indicators)
- summary={'version':VERSION,'canonical_jsonl_path':jsonl_relative,'jsonl_compression':'gzip' if jsonl_path.suffix=='.gz' else None,'canonical_uncompressed_sha256':record_io.logical_sha(ROOT),'canonical_csv_path':str(csv_path.relative_to(ROOT)),'canonical_sqlite_path':str(sqlite_path.relative_to(ROOT)),'built_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'records':len(rows),'missing_cells':sum(r['value'] is None for r in rows),'null_value_status_counts':{status:sum(r['value'] is None and r['value_status']==status for r in rows) for status in sorted({r['value_status'] for r in rows if r['value'] is None})},'reference_years':sorted({r['data_year'] for r in rows if type(r['data_year']) is int}),'unresolved_period_records':sum(r['data_year'] is None for r in rows),'source_series':len({r['series_id'] for r in rows}),'source_groups':len(coverage),'source_families':{},'scope_statement':'已驗證可得來源的全量整理；不是宣稱臺灣所有年代、所有縣市與每一圖書館都已完整。','all_history_complete':False}
+ summary={'version':VERSION,'canonical_jsonl_path':jsonl_relative,'jsonl_compression':'gzip' if jsonl_path.suffix=='.gz' else None,'canonical_uncompressed_sha256':record_io.logical_sha(ROOT),'canonical_csv_path':str(csv_path.relative_to(ROOT)),'canonical_sqlite_path':str(sqlite_path.relative_to(ROOT)),'built_at':datetime.datetime.now(ZoneInfo('Asia/Taipei')).isoformat(),'records':len(rows),'missing_cells':sum(r['value'] is None for r in rows),'null_value_status_counts':{status:sum(r['value'] is None and r['value_status']==status for r in rows) for status in sorted({r['value_status'] for r in rows if r['value'] is None})},'reference_years':sorted({r['data_year'] for r in rows if type(r['data_year']) is int}),'unresolved_period_records':sum(r['data_year'] is None for r in rows),'source_series':len({r['series_id'] for r in rows}),'source_groups':len(coverage),'source_families':{},'scope_statement':'已驗證可得來源的全量整理；不是宣稱臺灣所有年代、所有縣市與每一圖書館都已完整。','all_history_complete':False}
  for r in rows:
   fam='國資圖公開全國圖表' if r['source_id'].startswith('public-chart-') else ('國資圖2023開放資料（含縣市）' if r['source_id']=='ogdl-api-2023' else r.get('source_family','其他官方歷史表'))
   summary['source_families'][fam]=summary['source_families'].get(fam,0)+1

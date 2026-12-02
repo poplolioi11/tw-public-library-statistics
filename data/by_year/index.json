@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "canonical_path": "data/combined/observations.jsonl.gz",
-  "records": 77733,
+  "records": 81673,
   "unresolved_period_records": 695,
   "partitions": [
     {
@@ -154,117 +154,117 @@
     {
       "data_year": 2011,
       "path": "data/by_year/2011.jsonl",
-      "records": 1951,
-      "bytes": 10925883,
-      "sha256": "84f12abc38acd75bd3b4ae12b366dbbb34b3affc43183c01a156e11f655f17d9"
+      "records": 2083,
+      "bytes": 11662043,
+      "sha256": "974d6e583665fbb70b7bbf8bb3a304c148ff9d781bf02b7edd38d8afd379f756"
     },
     {
       "data_year": 2012,
       "path": "data/by_year/2012.jsonl.gz",
-      "records": 18677,
-      "bytes": 2426285,
-      "sha256": "9e97e7fb1d1b178f664533910e42ceeaf8a0a2c787cffbcbf8f54ed1fbb30481",
+      "records": 18809,
+      "bytes": 2441545,
+      "sha256": "ed4a73b5de63d31020db37c8d80e026fe0ea80445973e5fde907a4c6d422e98d",
       "compression": "gzip",
-      "uncompressed_bytes": 109250453,
-      "uncompressed_sha256": "9ee5b4fffacec784aacacc806bda14d5397538cba05580c1dbf06893a5a46ae5"
+      "uncompressed_bytes": 109984232,
+      "uncompressed_sha256": "22d5033b38506071fca72596b8e375a1a59d91c6152a5c1743e5e3cb456bf5b4"
     },
     {
       "data_year": 2013,
       "path": "data/by_year/2013.jsonl",
-      "records": 1759,
-      "bytes": 9627169,
-      "sha256": "ee9e5e2bbf7b2b1cfb1189804b2f964a3332dee615a9e6ef0217c142e1afeb54"
+      "records": 1891,
+      "bytes": 10360954,
+      "sha256": "88ad68e9331d6230865dc6e52aeae9412bfea295e0c7b303c1875a9da8a63b84"
     },
     {
       "data_year": 2014,
       "path": "data/by_year/2014.jsonl",
-      "records": 1867,
-      "bytes": 10355974,
-      "sha256": "465b8b48be9b8d18a92716835888445a39d4c213842397b973c548691bb3733d"
+      "records": 1999,
+      "bytes": 11089755,
+      "sha256": "140eda9a2473fb5535b7c0c4f045c8f8e20ebcaf415dd0bc80ebdf5c87799184"
     },
     {
       "data_year": 2015,
       "path": "data/by_year/2015.jsonl",
-      "records": 2189,
-      "bytes": 12084617,
-      "sha256": "f9b71d7b7ac58ce6ed873db88a856879be1dab1af29e04a51bd8eec4d0d44a1d"
+      "records": 2321,
+      "bytes": 12818455,
+      "sha256": "d989ff11ddfb024b80a32e1a469550e3eb512341b6514298596b2eb2173fe031"
     },
     {
       "data_year": 2016,
       "path": "data/by_year/2016.jsonl",
-      "records": 3042,
-      "bytes": 15495032,
-      "sha256": "20694e15b3fe00a807fbd837f3fd83bf535530eea5bf590d16507b19b7d79c89"
+      "records": 3174,
+      "bytes": 16228821,
+      "sha256": "b27f002ffa608ca32792d8183d8b988a7bfac345e8db7d3eb414af955b10ba04"
     },
     {
       "data_year": 2017,
       "path": "data/by_year/2017.jsonl",
-      "records": 3194,
-      "bytes": 16222007,
-      "sha256": "49affcc51ad378be5c3ebe2f1c677eb1a4fc3953c7da5afb4bf7d45d7cea60ba"
+      "records": 3326,
+      "bytes": 16955879,
+      "sha256": "72be493bb8e7e9a73c5d21bc33a2045f8018540126b8cb24f7f83c4a48d3d7eb"
     },
     {
       "data_year": 2018,
       "path": "data/by_year/2018.jsonl",
-      "records": 3382,
-      "bytes": 17186429,
-      "sha256": "c65dcba9b06c1d46aa7ceab5b58a0ce3d06e136d201e222c20c2d7504373e8cb"
+      "records": 3514,
+      "bytes": 17920275,
+      "sha256": "53b259a3e1b3f8b0df75c875ba537d05ccd9d2ab5d0cbf49ce9326182dc11ba2"
     },
     {
       "data_year": 2019,
       "path": "data/by_year/2019.jsonl",
-      "records": 3330,
-      "bytes": 16871181,
-      "sha256": "8f374b2b98c387823b8e5e0a07b94e5a95cd7841d15d0171388e2a0efd5c0d5d"
+      "records": 3462,
+      "bytes": 17605038,
+      "sha256": "eb5d03ab56d6dc74083d28b94e45ca272bba9b373c3abdb903cacc23caae5dac"
     },
     {
       "data_year": 2020,
       "path": "data/by_year/2020.jsonl",
-      "records": 3617,
-      "bytes": 18516613,
-      "sha256": "19b00c89291f3d84b9fd842170bd283195681b63744297a6b70040c015c79926"
+      "records": 3749,
+      "bytes": 19250866,
+      "sha256": "aa010b7046d58225cb933b5c89bc52f3651fbecc899f719c1bd0ade1a65f881d"
     },
     {
       "data_year": 2021,
       "path": "data/by_year/2021.jsonl",
-      "records": 3608,
-      "bytes": 18033781,
-      "sha256": "b8065a19b1f34adcd2d6efcd89dd42c62d07dfb091083201a71c20bf8955cd93"
+      "records": 3740,
+      "bytes": 18768062,
+      "sha256": "4ee00b6326d466618f46133f0b975656097af0586270089f1716b734d2a1e915"
     },
     {
       "data_year": 2022,
       "path": "data/by_year/2022.jsonl",
-      "records": 3857,
-      "bytes": 19450046,
-      "sha256": "5b4d565045524b77942cf31430d7b0e2445d58d08f23cf06888f882f871335fa"
+      "records": 3989,
+      "bytes": 20184326,
+      "sha256": "4cc0c8f994a861e3756008caf2328ace6f99cc371422dfab73468fa848311af6"
     },
     {
       "data_year": 2023,
       "path": "data/by_year/2023.jsonl",
-      "records": 6170,
-      "bytes": 29015990,
-      "sha256": "384f278c398078aa8798e25c3885283e25c3b281a723788fdd4d2d4de8cbc8b8"
+      "records": 6302,
+      "bytes": 29750282,
+      "sha256": "bfb59cab82de8ca1b4bedc09349d5382c8676433b18a277cb36112ba919bd209"
     },
     {
       "data_year": 2024,
       "path": "data/by_year/2024.jsonl",
-      "records": 4035,
-      "bytes": 20328243,
-      "sha256": "c24cc2a6a98df93a9ddbfa1337c34ee097e3c900fee97687c75c5b305ddf0ba8"
+      "records": 4167,
+      "bytes": 21062552,
+      "sha256": "542475c2719368f9a1e65383448aba16e966f56fd5e3aedbf6b75d8c19b640b2"
     },
     {
       "data_year": 2025,
       "path": "data/by_year/2025.jsonl",
-      "records": 2819,
-      "bytes": 13963038,
-      "sha256": "06048751ba6704956ab1c70cbb52e863ce647f494a7ab102ac3c3496ec921dc7"
+      "records": 3327,
+      "bytes": 16768536,
+      "sha256": "757f1de7be7cc2d933606843b9c72ab70165e48eb40ffbe24b543ecf39d90176"
     },
     {
       "data_year": 2026,
       "path": "data/by_year/2026.jsonl",
-      "records": 1152,
-      "bytes": 5040041,
-      "sha256": "4cd989fa99339df824aa1744c00d81b2051508999d2810185f5544e98bedb544"
+      "records": 2736,
+      "bytes": 14000798,
+      "sha256": "d603dcfc3b6b271cfd28a7485fe152efb78948e3ac9f1e8275a3a2ea7f99996d"
     },
     {
       "data_year": null,

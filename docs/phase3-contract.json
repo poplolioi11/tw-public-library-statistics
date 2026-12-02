@@ -3,14 +3,14 @@
   "phase": "3",
   "scope": "Versioned default source selection for registered factual questions over all existing quantitative layers; raw values and phase2 comparison decisions remain unchanged.",
   "baseline": {
-    "version": "0.10.1",
+    "version": "0.11.0",
     "layers": {
-      "canonical": 77733,
+      "canonical": 81673,
       "local_statistical_cells": 18486,
       "programme_quantities": 123
     },
     "layer_raw_fingerprints": {
-      "canonical": "5520cdf926ed512b8227ea38f1465d09cee4dd4fcecfe69fa1e3849850248b9e",
+      "canonical": "788d331d79ea770044f6041dd96cf25bedf1c65f1854c9ca7be5bc8de4017daa",
       "local_statistical_cells": "2f3b30127fbf12aa743de1e2844a02681e7a967a8cb1efe7cbdc4a7c83e4335f",
       "programme_quantities": "503f2e60d56f34ddbcc7c392cb638e8e535676a7d90097331cf2470931cac662"
     }
@@ -245,6 +245,19 @@
       },
       "layer_raw_fingerprints": {
         "canonical": "322a316f7cd4605237155f28e0d3ada14885b2862060a37a99d722900fb114d7",
+        "local_statistical_cells": "2f3b30127fbf12aa743de1e2844a02681e7a967a8cb1efe7cbdc4a7c83e4335f",
+        "programme_quantities": "503f2e60d56f34ddbcc7c392cb638e8e535676a7d90097331cf2470931cac662"
+      }
+    },
+    {
+      "version": "0.10.1",
+      "layers": {
+        "canonical": 77733,
+        "local_statistical_cells": 18486,
+        "programme_quantities": 123
+      },
+      "layer_raw_fingerprints": {
+        "canonical": "5520cdf926ed512b8227ea38f1465d09cee4dd4fcecfe69fa1e3849850248b9e",
         "local_statistical_cells": "2f3b30127fbf12aa743de1e2844a02681e7a967a8cb1efe7cbdc4a7c83e4335f",
         "programme_quantities": "503f2e60d56f34ddbcc7c392cb638e8e535676a7d90097331cf2470931cac662"
       }

@@ -501,7 +501,9 @@
     "raw/ncl-reading-2025/extraction-metadata.json",
     "raw/dgbas-yearbook-114/documents.json",
     "raw/ncl-early-1985/documents.json",
-    "raw/ncl-early-89/documents.json"
+    "raw/ncl-early-89/documents.json",
+    "raw/nlpi-ebook-202611/documents.json",
+    "raw/tainan-library-2025/documents.json"
   ],
   "reviewed_cohort_registry": "data/reviewed_historical_cohorts.json",
   "historical_batch_inventory": "docs/historical-batches.json",

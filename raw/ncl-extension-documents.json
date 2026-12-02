@@ -729,5 +729,42 @@
       "discovered-ncl-ed94-statistics-t146",
       "discovered-ncl-ed94-statistics-t147"
     ]
+  },
+  {
+    "local_path": "raw/nlpi-ebook-202611/november.odt",
+    "sha256": "6fd7f499bb5251661e96e1c0068bdb49d1134da52c04f41a40843f0b725c15a7",
+    "download_url": "https://plisnet.nlpi.edu.tw/public/upload/DocumentDownload/26120109150916040313120.odt",
+    "source_url": "https://plisnet.nlpi.edu.tw/Frontend/ResourceShare/Index",
+    "source_title": "電子書服務平台各縣市會員統計表-115年11月",
+    "publication_date": "2026-12-01",
+    "source_edition_roc": "",
+    "source_ids": [
+      "discovered-nlpi-ebook-members-202611-tannual",
+      "discovered-nlpi-ebook-members-202611-tmonthly-and-cumulative"
+    ]
+  },
+  {
+    "local_path": "raw/tainan-library-2025/circulation.csv",
+    "sha256": "61916a42c8d4ff569f795bc62f13c88abc05992ddff461f0ba83922aab0895f4",
+    "download_url": "https://data.tainan.gov.tw/File/DirectDownload/3c4a8961-38d1-4e25-92c7-a2331799d5b3?fileName=114%E5%B9%B4%E8%87%BA%E5%8D%97%E5%B8%82%E5%85%AC%E5%85%B1%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%80%9F%E9%96%B1%E4%BA%BA%E6%AC%A1%E5%8F%8A%E5%80%9F%E9%96%B1%E5%86%8A%E6%95%B8%E7%B5%B1%E8%A8%88",
+    "source_url": "https://data.tainan.gov.tw/Resource/3c4a8961-38d1-4e25-92c7-a2331799d5b3",
+    "source_title": "114年臺南市公共圖書館借閱人次及借閱冊數統計",
+    "publication_date": "2026-03-21",
+    "source_edition_roc": "114",
+    "source_ids": [
+      "discovered-tainan-library-2025-circulation-tcirculation"
+    ]
+  },
+  {
+    "local_path": "raw/tainan-library-2025/collection.csv",
+    "sha256": "8f283aac283904e0852ca21096991d139ebb2a03b337ae7b9b2a708dc4e248c0",
+    "download_url": "https://data.tainan.gov.tw/File/DirectDownload/51ac3835-aa20-4aa9-9e1e-1a60e9c152fb?fileName=114%E5%B9%B4%E8%87%BA%E5%8D%97%E5%B8%82%E5%85%AC%E5%85%B1%E5%9C%96%E6%9B%B8%E9%A4%A8%E9%A4%A8%E8%97%8F%E6%95%B8%E9%87%8F%E7%B5%B1%E8%A8%88",
+    "source_url": "https://data.tainan.gov.tw/Resource/51ac3835-aa20-4aa9-9e1e-1a60e9c152fb",
+    "source_title": "114年臺南市公共圖書館館藏數量統計",
+    "publication_date": "2026-03-21",
+    "source_edition_roc": "114",
+    "source_ids": [
+      "discovered-tainan-library-2025-collection-tcollection"
+    ]
   }
 ]

@@ -1,0 +1,19 @@
+{
+  "records": 3564,
+  "tables": {
+    "annual": 990,
+    "monthly-and-cumulative": 2574
+  },
+  "value_statuses": {
+    "reported": 3552,
+    "source_marker": 12
+  },
+  "reported_zeroes": 21,
+  "independent_emf_grid_sha256": {
+    "1": "85f08ded38e300e9201d20fdb8bc620cd4526b361fdf85a83c056610890c0309",
+    "2": "2d02a48c53645c00909e75b644a1dec7c1b640117daf982c95249e29baa8ad95",
+    "3": "dce92cb3498cdc3639e8a600bfdedad3ab18fb66fb6bc1459f869bf9318e7812",
+    "4": "d2c1940fab1f08f620f16535de625272ff3e6a707285c036c9c783878ec4a57c"
+  },
+  "human_double_collation_completed": false
+}

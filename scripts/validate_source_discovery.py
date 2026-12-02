@@ -61,6 +61,15 @@ NOV_FORMAL_ROWS = {
     'ncl-ed89-public-libraries': (
         'ncl_early_89', 402, 'cd394d40fb89fb9e0624513adecc95b6642669ae21898a01168410f2a7cb040c',
         'https://www.ncl.edu.tw/files/file_pool/1/0Q083565690358881489/d5d8b3d1-b854-413a-935d-b14a780c3f2b.pdf'),
+    'nlpi-ebook-members-202611': (
+        'nlpi_ebook_202611', 3564, '6fd7f499bb5251661e96e1c0068bdb49d1134da52c04f41a40843f0b725c15a7',
+        'https://plisnet.nlpi.edu.tw/public/upload/DocumentDownload/26120109150916040313120.odt'),
+    'tainan-library-2025-collection': (
+        'tainan_library_2025', 235, '8f283aac283904e0852ca21096991d139ebb2a03b337ae7b9b2a708dc4e248c0',
+        'https://data.tainan.gov.tw/File/DirectDownload/51ac3835-aa20-4aa9-9e1e-1a60e9c152fb?fileName=114%E5%B9%B4%E8%87%BA%E5%8D%97%E5%B8%82%E5%85%AC%E5%85%B1%E5%9C%96%E6%9B%B8%E9%A4%A8%E9%A4%A8%E8%97%8F%E6%95%B8%E9%87%8F%E7%B5%B1%E8%A8%88'),
+    'tainan-library-2025-circulation': (
+        'tainan_library_2025', 141, '61916a42c8d4ff569f795bc62f13c88abc05992ddff461f0ba83922aab0895f4',
+        'https://data.tainan.gov.tw/File/DirectDownload/3c4a8961-38d1-4e25-92c7-a2331799d5b3?fileName=114%E5%B9%B4%E8%87%BA%E5%8D%97%E5%B8%82%E5%85%AC%E5%85%B1%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%80%9F%E9%96%B1%E4%BA%BA%E6%AC%A1%E5%8F%8A%E5%80%9F%E9%96%B1%E5%86%8A%E6%95%B8%E7%B5%B1%E8%A8%88'),
 }
 PUBLICATION_FIELDS = {'snapshot_distribution', 'public_evidence_path', 'public_evidence_sha256', 'public_projection_policy'}
 LAYER_NONSTATISTICAL_FIELDS = PUBLICATION_FIELDS | {'original_fields'}

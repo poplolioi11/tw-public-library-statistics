@@ -14,7 +14,8 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 RAW=ROOT/'raw'/'official-local'
 OUT=ROOT/'derived'
-SEEDS=[127807,117921,84379,84915,164580,164579,164577,164576,164575,164568,168119,173850,177249]
+# 130199 is the previously verified Hsinchu long series. Related links are not stable.
+SEEDS=[127807,117921,84379,84915,130199,164580,164579,164577,164576,164575,164568,168119,173850,177249]
 UA='Taiwan-public-library-statistics/0.1 (source-linked public-data research)'
 
 def utc(): return dt.datetime.now(dt.timezone.utc).isoformat()
@@ -235,7 +236,14 @@ def main():
     with ThreadPoolExecutor(max_workers=5) as ex:
         future=[ex.submit(resource,ds,r,args.refresh) for ds in datasets for r in ds['resources']]
         for f in as_completed(future):docs.append(f.result())
-    docs.sort(key=lambda x:(x['dataset_id'],x['resource_index']))
+    # Preserve established document order; new catalogues must not renumber
+    # existing local source_record_id values by inserting duplicate rows.
+    previous_manifest=OUT/'local_historical_metadata.json'
+    previous_docs=json.loads(previous_manifest.read_text()).get('documents',[]) if previous_manifest.is_file() else []
+    def document_key(doc):
+        return (doc['dataset_id'],doc['source_download_url'])
+    previous_order={document_key(doc):i for i,doc in enumerate(previous_docs)}
+    docs.sort(key=lambda doc:(previous_order.get(document_key(doc),len(previous_order)),doc['dataset_id'],doc['resource_index']))
     rows=[];raw_rows=0
     for d in docs:
         if d['status']!='downloaded':continue

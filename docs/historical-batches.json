@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "data_version": "0.10.1",
-  "data_build": "2026-11-27T17:13:38.372509+00:00",
+  "data_version": "0.11.0",
+  "data_build": "2026-12-03T06:14:58.218285+08:00",
   "registry_path": "data/reviewed_historical_cohorts.json",
   "registered_cohorts": [
     {
@@ -8784,9 +8784,233 @@
       "scope": "89卷公共圖書館章表3-1、3-4、3-5、3-6，1997、1999及跨時點調查原表，保留舊行政區及原註。",
       "completion_scope": "All cells/spans of explicitly listed reviewed tables or prose only; not every table/chapter/year/county.",
       "canonical_status": "all_source_count_present"
+    },
+    {
+      "id": "nlpi_ebook_202611",
+      "review_status": "source_reviewed",
+      "derived_csv": "derived/nlpi_ebook_202611_long.csv",
+      "source_csv_available": true,
+      "source_ids": [
+        "discovered-nlpi-ebook-members-202611-tannual",
+        "discovered-nlpi-ebook-members-202611-tmonthly-and-cumulative"
+      ],
+      "data_years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "edition_roc": [],
+      "publication_dates": [
+        "2026-12-01"
+      ],
+      "source_csv_counts": {
+        "records": 3564,
+        "numeric_cells": 3552,
+        "source_blank_cells": 0,
+        "other_missing_cells": 12,
+        "value_status_counts": {
+          "reported": 3552,
+          "source_marker": 12
+        }
+      },
+      "canonical_counts": {
+        "records": 3564,
+        "numeric_cells": 3552,
+        "source_blank_cells": 0,
+        "other_missing_cells": 12,
+        "value_status_counts": {
+          "reported": 3552,
+          "source_marker": 12
+        }
+      },
+      "uncertain_label_records": 0,
+      "unit_conflict_records": 0,
+      "table_inventory": [
+        {
+          "source_id": "discovered-nlpi-ebook-members-202611-tannual",
+          "source_table": "annual",
+          "source_table_title": "電子書服務平台_各縣市會員使用統計表_年度",
+          "source_cells": 990,
+          "numeric_cells": 990,
+          "source_blank_cells": 0,
+          "other_missing_cells": 0,
+          "data_years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "edition_roc": [],
+          "pdf_pages": [],
+          "printed_pages": [],
+          "source_sha256": [
+            "6fd7f499bb5251661e96e1c0068bdb49d1134da52c04f41a40843f0b725c15a7"
+          ],
+          "uncertain_label_records": 0,
+          "unit_conflict_records": 0
+        },
+        {
+          "source_id": "discovered-nlpi-ebook-members-202611-tmonthly-and-cumulative",
+          "source_table": "monthly-and-cumulative",
+          "source_table_title": "電子書服務平台_各縣市會員使用統計表_月份（累計及本年度當月）",
+          "source_cells": 2574,
+          "numeric_cells": 2562,
+          "source_blank_cells": 0,
+          "other_missing_cells": 12,
+          "data_years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "edition_roc": [],
+          "pdf_pages": [],
+          "printed_pages": [],
+          "source_sha256": [
+            "6fd7f499bb5251661e96e1c0068bdb49d1134da52c04f41a40843f0b725c15a7"
+          ],
+          "uncertain_label_records": 0,
+          "unit_conflict_records": 0
+        }
+      ],
+      "metadata_paths": [
+        "raw/nlpi-ebook-202611/documents.json"
+      ],
+      "scope": "國資圖115年11月版電子書平台報表，22縣市年度、各月與兩個累計序列共3,564原格；平台分類，保留原報比率錯誤。",
+      "completion_scope": "All cells/spans of explicitly listed reviewed tables or prose only; not every table/chapter/year/county.",
+      "canonical_status": "all_source_count_present"
+    },
+    {
+      "id": "tainan_library_2025",
+      "review_status": "source_reviewed",
+      "derived_csv": "derived/tainan_library_2025_long.csv",
+      "source_csv_available": true,
+      "source_ids": [
+        "discovered-tainan-library-2025-circulation-tcirculation",
+        "discovered-tainan-library-2025-collection-tcollection"
+      ],
+      "data_years": [
+        2025
+      ],
+      "edition_roc": [
+        114
+      ],
+      "publication_dates": [
+        "2026-03-21"
+      ],
+      "source_csv_counts": {
+        "records": 376,
+        "numeric_cells": 370,
+        "source_blank_cells": 6,
+        "other_missing_cells": 0,
+        "value_status_counts": {
+          "reported": 370,
+          "source_blank": 6
+        }
+      },
+      "canonical_counts": {
+        "records": 376,
+        "numeric_cells": 370,
+        "source_blank_cells": 6,
+        "other_missing_cells": 0,
+        "value_status_counts": {
+          "reported": 370,
+          "source_blank": 6
+        }
+      },
+      "uncertain_label_records": 0,
+      "unit_conflict_records": 0,
+      "table_inventory": [
+        {
+          "source_id": "discovered-tainan-library-2025-circulation-tcirculation",
+          "source_table": "circulation",
+          "source_table_title": "114年臺南市公共圖書館借閱人次及借閱冊數統計",
+          "source_cells": 141,
+          "numeric_cells": 138,
+          "source_blank_cells": 3,
+          "other_missing_cells": 0,
+          "data_years": [
+            2025
+          ],
+          "edition_roc": [
+            114
+          ],
+          "pdf_pages": [],
+          "printed_pages": [],
+          "source_sha256": [
+            "61916a42c8d4ff569f795bc62f13c88abc05992ddff461f0ba83922aab0895f4"
+          ],
+          "uncertain_label_records": 0,
+          "unit_conflict_records": 0
+        },
+        {
+          "source_id": "discovered-tainan-library-2025-collection-tcollection",
+          "source_table": "collection",
+          "source_table_title": "114年臺南市公共圖書館館藏數量統計",
+          "source_cells": 235,
+          "numeric_cells": 232,
+          "source_blank_cells": 3,
+          "other_missing_cells": 0,
+          "data_years": [
+            2025
+          ],
+          "edition_roc": [
+            114
+          ],
+          "pdf_pages": [],
+          "printed_pages": [],
+          "source_sha256": [
+            "8f283aac283904e0852ca21096991d139ebb2a03b337ae7b9b2a708dc4e248c0"
+          ],
+          "uncertain_label_records": 0,
+          "unit_conflict_records": 0
+        }
+      ],
+      "metadata_paths": [
+        "raw/tainan-library-2025/documents.json"
+      ],
+      "scope": "臺南市文化局114年館藏、借閱兩報完整376格，館別、總計、留白與原報加總差各別保留。",
+      "completion_scope": "All cells/spans of explicitly listed reviewed tables or prose only; not every table/chapter/year/county.",
+      "canonical_status": "all_source_count_present"
     }
   ],
-  "registered_source_cells": 57758,
+  "registered_source_cells": 61698,
   "historical_canonical_records": 21493,
   "legacy_canonical_scope": {
     "records": 1269,

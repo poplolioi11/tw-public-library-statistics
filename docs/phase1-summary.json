@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "scope_id": "public-library-source-inventory-2005-2025-v1",
   "scope_version": "1.0.0",
-  "dataset_version": "0.10.1",
-  "canonical_records": 77733,
-  "canonical_statistical_content_sha256": "5520cdf926ed512b8227ea38f1465d09cee4dd4fcecfe69fa1e3849850248b9e",
+  "dataset_version": "0.11.0",
+  "canonical_records": 81673,
+  "canonical_statistical_content_sha256": "788d331d79ea770044f6041dd96cf25bedf1c65f1854c9ca7be5bc8de4017daa",
   "authority_slots_expected": 88,
   "authority_slots_with_recorded_attempt": 88,
   "authority_check_status_counts": {
@@ -18,11 +18,11 @@
     "checked_relevant_source_found": 8
   },
   "source_candidates_listed": 440,
-  "reviewed_batch_inventory_entries": 25,
-  "raw_source_profiles": 48825,
+  "reviewed_batch_inventory_entries": 27,
+  "raw_source_profiles": 51445,
   "discovery_matrix_cells": 4830,
-  "matched_value_navigation_cells": 3669,
-  "unclassified_observations": 19250,
+  "matched_value_navigation_cells": 3671,
+  "unclassified_observations": 21296,
   "historical_or_other_raw_region_profiles": 15007,
   "all_original_observation_ids_accounted_for": true,
   "all_history_complete": false,
@@ -65,7 +65,7 @@
     },
     {
       "path": "canonical_statistical_content",
-      "sha256": "5520cdf926ed512b8227ea38f1465d09cee4dd4fcecfe69fa1e3849850248b9e"
+      "sha256": "788d331d79ea770044f6041dd96cf25bedf1c65f1854c9ca7be5bc8de4017daa"
     },
     {
       "path": "raw/phase1-inventory/central.json",

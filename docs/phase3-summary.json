@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.10.1",
+  "dataset_version": "0.11.0",
   "policy_version": "1.1.1",
   "scope": "Registered source selection over the complete existing quantitative inventory; not additional operational statistics.",
   "counts": {
-    "record_routes": 96342,
+    "record_routes": 100282,
     "candidate_decisions": 115356,
     "queries": 22,
     "series_edges": 63121
@@ -12,7 +12,7 @@
   "registered_profiles": 22,
   "route_status_counts": {
     "registered_profile_candidate": 73047,
-    "unreviewed_source_version": 19488,
+    "unreviewed_source_version": 23428,
     "no_default_profile_for_original_scope": 3807
   },
   "selection_status_counts": {
@@ -29,7 +29,7 @@
   "tables": [
     {
       "table": "record_routes",
-      "records": 96342,
+      "records": 100282,
       "csv": "derived/phase3/record_routes.csv.gz",
       "jsonl": "derived/phase3/record_routes.jsonl.gz"
     },
@@ -53,7 +53,7 @@
     }
   ],
   "layer_raw_fingerprints": {
-    "canonical": "5520cdf926ed512b8227ea38f1465d09cee4dd4fcecfe69fa1e3849850248b9e",
+    "canonical": "788d331d79ea770044f6041dd96cf25bedf1c65f1854c9ca7be5bc8de4017daa",
     "local_statistical_cells": "2f3b30127fbf12aa743de1e2844a02681e7a967a8cb1efe7cbdc4a7c83e4335f",
     "programme_quantities": "503f2e60d56f34ddbcc7c392cb638e8e535676a7d90097331cf2470931cac662"
   },
@@ -65,10 +65,10 @@
   "no_aggregation": true,
   "no_geographic_recoding": true,
   "inputs": {
-    "derived/phase2/annotations.jsonl.gz": "7298484c1615cff8dc716390a284429af900d97a57505c5fcdadf4661094e732",
-    "derived/phase2/evidence_cards.jsonl": "ee3cd539d3edac2e10224dae9baf724d4cf2fee0d1773a9f109f1260635f453e",
-    "docs/phase3-contract.json": "aef4936270ae73a270360d9edb311f0eeb7e28164e2e4a49b442407f4125fdb7",
-    "docs/phase3-profiles.json": "4258452b73a04d857a5911359038c7cfae36929b8c6e0f841a91f6f3b1f14985",
+    "derived/phase2/annotations.jsonl.gz": "8b5f3d2892fe95e2522b75761e12a5bc1835cc3fb4773d219c0bc0d72d5720a8",
+    "derived/phase2/evidence_cards.jsonl": "63601c0a02cb85f2d489f954e9b240dfa1fcf11015be8a42628203a00f867602",
+    "docs/phase3-contract.json": "692f4dbccfa3d4ef43a7cfd8082fab83a1a9e3144174970991086b18b4c2c9c9",
+    "docs/phase3-profiles.json": "49bbad021b892fb832c250e6baaa67d744eb35c55e768f60b9af01a247107582",
     "scripts/phase3_engine.py": "c37ffc648ab0efb176a95468288e1d2dfaca1351f1ae69a9ab8cee9531223301",
     "scripts/build_phase3.py": "e3f43b532bdaf932cf7458abe000a28d746c4306468ed1ac5ea3564bf7771c30"
   },
@@ -1406,16 +1406,16 @@
       "bytes": 4572776
     },
     "derived/phase3/record_routes.csv.gz": {
-      "sha256": "ab3ee5b511dfb9e2f1849154200e3f1a76f39e7cd60c6025486df35bf5848955",
-      "bytes": 8635384
+      "sha256": "71f217aa7447e9b73393db4f789dd161b7d3cca33dafb15a6ee91754a7755b50",
+      "bytes": 9156416
     },
     "derived/phase3/record_routes.jsonl.gz": {
-      "sha256": "26a19bb26760378a2ec1dd51333b7386a4ce501af58c554053fc848bf0ea834e",
-      "bytes": 9997456
+      "sha256": "479c18ec6ec754498bcf59477ef60fcf6767f8581f8b1e24fdef68bee83cd5c4",
+      "bytes": 10683437
     },
     "derived/phase3/selection.sqlite": {
-      "sha256": "cca9e7ad56796b85ee66a4cbe9f932138aee365764d95bdb025ee093365be974",
-      "bytes": 78864384
+      "sha256": "612ed64b7f76a5848beb231ebe6257801e84ecea991ad207e269a01cf0957f2b",
+      "bytes": 79884288
     },
     "derived/phase3/series_edges.csv": {
       "sha256": "5690c3790edeff635e3307093d1939c5efa70e32e99b7b56a00365cb9ce1ffc1",

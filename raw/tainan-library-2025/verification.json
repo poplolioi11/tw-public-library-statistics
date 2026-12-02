@@ -1,0 +1,14 @@
+{
+  "records": 376,
+  "tables": {
+    "collection": 235,
+    "circulation": 141
+  },
+  "value_statuses": {
+    "reported": 370,
+    "source_blank": 6
+  },
+  "reported_zeroes": 91,
+  "independent_emf_grid_sha256": {},
+  "human_double_collation_completed": false
+}

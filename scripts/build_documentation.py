@@ -165,6 +165,10 @@ def family_scope(name,subset):
         if any(row.get('component_source_id')=='moe-library-ods' for row in subset):
             return '1994–2009年社3全國表與2005–2025年設立別／2006–2025年縣市別原工作簿分列，國家圖書館欄依原表'
         return f'{span}近16年統計社3表，含國家圖書館；單位千冊／千人次，不與重疊出版版本相加'
+    if name == '國資圖電子書服務平台縣市會員統計':
+        return '115年11月發布版的22縣市歷史年度、當月與累計值；平台縣市歸類與去重口徑未明示'
+    if name == '臺南市公共圖書館年度營運統計':
+        return '2025年館別館藏與借閱兩完整原表；分館與原報合計分列'
     return f'{span}所列來源；按口徑與版本選取'
 
 def source_family_table(context,ai=False):

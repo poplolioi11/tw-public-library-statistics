@@ -1,14 +1,14 @@
 {
-  "version": "0.10.1",
-  "records": 77733,
-  "missing_cells": 9802,
+  "version": "0.11.0",
+  "records": 81673,
+  "missing_cells": 9820,
   "null_status_counts": {
     "not_available_in_source": 206,
-    "source_blank": 1445,
-    "source_marker": 8151
+    "source_blank": 1451,
+    "source_marker": 8163
   },
-  "original_statistical_content_sha256": "5520cdf926ed512b8227ea38f1465d09cee4dd4fcecfe69fa1e3849850248b9e",
-  "public_statistical_content_sha256": "5520cdf926ed512b8227ea38f1465d09cee4dd4fcecfe69fa1e3849850248b9e",
+  "original_statistical_content_sha256": "788d331d79ea770044f6041dd96cf25bedf1c65f1854c9ca7be5bc8de4017daa",
+  "public_statistical_content_sha256": "788d331d79ea770044f6041dd96cf25bedf1c65f1854c9ca7be5bc8de4017daa",
   "statistical_and_source_fields_unchanged": true,
   "original_contact_files_omitted": 22,
   "original_contact_values_redistributed": false,

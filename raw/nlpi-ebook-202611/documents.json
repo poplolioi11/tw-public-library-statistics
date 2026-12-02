@@ -1,0 +1,18 @@
+{
+  "documents": [
+    {
+      "candidate_id": "nlpi-ebook-members-202611",
+      "title": "電子書服務平台各縣市會員統計表-115年11月",
+      "sha256": "6fd7f499bb5251661e96e1c0068bdb49d1134da52c04f41a40843f0b725c15a7",
+      "official_url": "https://plisnet.nlpi.edu.tw/public/upload/DocumentDownload/26120109150916040313120.odt",
+      "catalogue_url": "https://plisnet.nlpi.edu.tw/Frontend/ResourceShare/Index",
+      "source_local_path": "raw/nlpi-ebook-202611/november.odt",
+      "retrieved_at": "2026-12-02T22:04:10.502872+00:00",
+      "edition_raw": "2026-12-01發布的115年11月版",
+      "publication_date": "2026-12-01",
+      "publisher": "國立公共資訊圖書館",
+      "source_sha256": "6fd7f499bb5251661e96e1c0068bdb49d1134da52c04f41a40843f0b725c15a7",
+      "recheck_interval_days": 365
+    }
+  ]
+}
