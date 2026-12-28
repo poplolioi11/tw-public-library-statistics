@@ -372,13 +372,13 @@
     },
     {
       "path": "README.en.md",
-      "sha256": "742ebad56feabe10741146bd4191dc901bddd02b562bf9c713d355d0f97a5c50",
-      "bytes": 33704
+      "sha256": "52997bc3bc3d6eea7b4fa84597bab31706ac23374bd9e6ef92c5a4053cde794c",
+      "bytes": 34960
     },
     {
       "path": "README.md",
-      "sha256": "782e428469578ea1cbdf8842c9cbc3d85feed0d34bce0f80424463b519d058ee",
-      "bytes": 29646
+      "sha256": "50154749aabdf88492294ba33b0a85de14f1f8cb9ce91cacddbd6a62659e2047",
+      "bytes": 31640
     },
     {
       "path": "VERSION",
@@ -22022,12 +22022,12 @@
     },
     {
       "path": "SHA256SUMS",
-      "sha256": "db8c76e8a8d80022f9d0501fe896a51bb01e7d7d247b36d7b38e49a9df59bd53",
+      "sha256": "b7602925de2f410879b1605ac4aae6e55a95bcda11eca58e70ec8a2a14949624",
       "bytes": 623260
     },
     {
       "path": "RELEASE_MANIFEST.json",
-      "sha256": "0832ef9c67ba053e437e91c43973479401d4d99a3095944c60d1b4d2bd28fc25",
+      "sha256": "20c55dcc4cd113608c9fe3827c1615bc3301fba6f14f736cf94a88da855959ca",
       "bytes": 947815
     }
   ],

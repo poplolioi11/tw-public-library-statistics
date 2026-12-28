@@ -1,5 +1,17 @@
 # Taiwan Public Library Statistics Across Years
 
+[**Download v0.13.0**](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.13.0) · [Charts](https://poplolioi11.github.io/tw-public-library-statistics/) · [繁體中文](README.md)
+
+[Excel](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.13.0/01_START.xlsx) · [CSV](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.13.0/02_county.csv) · [Parquet](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.13.0/03_observations.parquet) · [Documentation](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.13.0/04_documentation.zip)
+
+I brought together figures from annual reports and statistical tables so readers can trace each figure back to its source. To compare counties and cities, start with Excel or CSV. Both cover 455 county or city years from 2006 to 2025. Check changes in administrative boundaries before comparing years.
+
+Parquet contains all 83,816 observations. Some cover overlapping populations or different editions of the same table. Do not sum the whole file.
+
+## Reference for v0.12.0
+
+The files on this branch and the figures below refer to v0.12.0. Cite the version you actually use.
+
 [完整中文說明](README.md#完整中文說明) · [Open the chart explorer](https://poplolioi11.github.io/tw-public-library-statistics/) · [Download v0.12.0](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.12.0)
 
 This is an English translation and navigation guide to the existing Chinese documentation. It adds no new statistical observations, review certification, or dataset version. Consult the Chinese documentation for exact source terminology and original quotations.
@@ -73,7 +85,7 @@ For this series, consult the [official query page](https://winstacity.dgbas.gov.
 
 ## Download and read the data
 
-[Version and complete downloads](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.12.0) · [Read JSONL by year](data/by_year/index.json)
+[v0.12.0 files and release notes](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.12.0) · [Read JSONL by year](data/by_year/index.json)
 
 The public copies remove unrelated contact fields from 22 original files and provide statistical projections with separate hashes. Original source URLs, source-file SHA hashes, and every statistical value are retained. See [the distinction between public copies and source originals](docs/PUBLICATION.md).
 

@@ -1,10 +1,29 @@
 # Taiwan Public Library Statistics · 臺灣公共圖書館統計
 
+[**看借閱趨勢 · Charts**](https://poplolioi11.github.io/tw-public-library-statistics/?profile=national-ncl-book-loans-panel&from=2020&to=2024)　[**下載 v0.13.0 · Downloads**](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.13.0)　[English](README.en.md)
+
+臺灣各縣市有多少座公共圖書館？每年借出多少本書？我把分散在不同年報和統計表裡的數字整理在一起，讓讀者能從圖表查回原表。
+
+How many public libraries does each county or city have? How many books do readers borrow each year? Follow a data point back to the table it came from.
+
+[Excel](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.13.0/01_START.xlsx) · [CSV](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.13.0/02_county.csv) · [Parquet](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.13.0/03_observations.parquet) · [說明文件 / Docs](https://github.com/poplolioi11/tw-public-library-statistics/releases/download/v0.13.0/04_documentation.zip)
+
+**縣市比較**用 Excel 或 CSV，兩者都有 2006–2025 年的 455 筆縣市年度紀錄。行政區依各年原表，跨年比較請留意縣市改制。**查原始觀測**用 Parquet，83,816 筆涵蓋不同統計範圍，請勿整表加總。
+
+Excel and CSV contain the same 455 county and city records for 2006–2025. Boundaries changed over time. For all 83,816 observations, use Parquet. The file covers overlapping populations, so summing every row would double-count some figures.
+
+**版本說明**　下方保留主分支的 [v0.12.0 資料與重現說明](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.12.0)。引用時請註明實際下載的版本。  
+**Version note**　The reference below documents the v0.12.0 files on this branch. Cite the version you download.
+
+---
+
+## v0.12.0 · 資料與圖表指南 / Reference
+
 **Explore library collections, circulation, counts, and services—and trace each value back to its official source.**
 
 **查館藏、借閱、館數與服務統計，並追溯每個數字的官方來源。** 提供互動圖表與 CSV／JSONL／SQLite 資料。
 
-[English documentation](README.en.md) · [完整中文說明](#完整中文說明) · [**Open explorer｜開啟圖表**](https://poplolioi11.github.io/tw-public-library-statistics/) · [Downloads｜完整下載](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.12.0)
+[English documentation](README.en.md) · [完整中文說明](#完整中文說明) · [**Open explorer｜開啟圖表**](https://poplolioi11.github.io/tw-public-library-statistics/) · [v0.12.0｜固定版下載](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.12.0)
 
 ## Start with a question｜從一個問題開始
 
@@ -66,7 +85,7 @@ Data **v0.12.0** · [Coverage｜完整度與缺口](COVERAGE.md) · [Citation｜
 
 ## 目前收錄什麼
 
-目前 **81,985 筆來源觀測紀錄**，含 **207 格明示缺值**、**1,451 格原印留白**、**8,175 格原印文字狀態**及不同出版版本。紀錄數不是圖書館間數，也不能整表相加。
+v0.12.0 收錄 **81,985 筆來源觀測紀錄**，含 **207 格明示缺值**、**1,451 格原印留白**、**8,175 格原印文字狀態**及不同出版版本。紀錄數不是圖書館間數，也不能整表相加。
 
 | 來源族群 | 已整理的範圍 | 紀錄數 |
 |---|---|---:|
@@ -99,7 +118,7 @@ Data **v0.12.0** · [Coverage｜完整度與缺口](COVERAGE.md) · [Citation｜
 
 ## 下載與讀取
 
-[版本與完整下載](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.12.0) · [按年度讀取 JSONL](data/by_year/index.json)
+[v0.12.0 版本與完整下載](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.12.0) · [按年度讀取 JSONL](data/by_year/index.json)
 
 公開副本移除22份原始檔的無關聯絡欄，以另有雜湊的統計投影提供；原始來源網址、原件SHA及每筆統計值均保留。詳[公開副本與來源原件的區別](docs/PUBLICATION.md)。
 
@@ -230,7 +249,7 @@ This v0.9.1 archive compiles 58,245 source observations of Taiwan public-library
 
 [直接開啟圖表](https://poplolioi11.github.io/tw-public-library-statistics/)。不必下載整份HTML；先載入問題目錄，再按所選數列讀取小型JSON。手機刻度文字使用固定字級；每個點位及表格數值都能回官方原件或官方動態查詢入口，另附原件SHA、原表位置與版次。
 
-資料版本仍為 **v0.12.0**，閱覽器另列 **v1.1.0**。既有1677組原刊數列、2767組問題內數列與847個預算區間完整轉出；相同原數列可出現在不同問題，這些數量不可相加成統計觀測。只改呈現與傳輸，原值、缺值、口徑、選源及准許線段不變。明列的單期來源批次另以完整表格提供；其他沒有合格圖表的紀錄仍保留於正式資料包。
+本節資料版本為 **v0.12.0**，閱覽器另列 **v1.1.0**。既有1677組原刊數列、2767組問題內數列與847個預算區間完整轉出；相同原數列可出現在不同問題，這些數量不可相加成統計觀測。只改呈現與傳輸，原值、缺值、口徑、選源及准許線段不變。明列的單期來源批次另以完整表格提供；其他沒有合格圖表的紀錄仍保留於正式資料包。
 
 [網站範圍、重建與驗收](docs/LIGHTWEIGHT_SITE.md)。既有單檔閱覽頁仍作離線用途，GitHub Pages只部署 `site/light/`。
 
